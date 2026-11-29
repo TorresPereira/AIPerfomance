@@ -2,7 +2,7 @@
   "tipo_prova": "triathlon",
   "prova_categoria": "middle",
   "foco_modalidade": "run",
-  "horas_semana": 8,
+  "horas_semana": 6,
   "dias_disponiveis": [
     "seg",
     "ter",
@@ -35,5 +35,5 @@
       "duracao_min": 60
     }
   ],
-  "atualizado_em": "2026-11-08T21:22:53.686Z"
+  "atualizado_em": "2026-11-29T22:50:34.179Z"
 }
