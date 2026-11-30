@@ -1,1 +1,4 @@
-{"action": "sync_plano", "ts": 1795992746081}
+{
+  "action": "gerar_plano",
+  "ts": 1795992637518
+}
