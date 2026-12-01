@@ -168,8 +168,8 @@
               "esporte": "swim",
               "tipo": "Natacao Base Tecnica",
               "duracao_min": 45,
-              "zona": "Z2",
-              "descricao": "Sessão fixa de natação — foco em técnica de braçada, respiração bilateral e posição hidrodinâmica.",
+              "zona": "Z1",
+              "descricao": "Reduzida de Z2 para Z1 dado déficit de sono acumulado e treino intenso hoje — foco técnico puro sem carga cardíaca elevada.",
               "longo": false,
               "estrutura": null,
               "fixo": false
