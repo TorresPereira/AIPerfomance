@@ -186,10 +186,10 @@
           "sessoes": [
             {
               "esporte": "bike",
-              "tipo": "Tempo Bike 2x15min",
-              "duracao_min": 55,
+              "tipo": "Tempo Bike 2x12min",
+              "duracao_min": 50,
               "zona": "Z3",
-              "descricao": "Dois blocos de esforço contínuo em Z3 para desenvolver limiar aeróbico na bicicleta.",
+              "descricao": "Redução de 2x15 para 2x12min no Z3 devido ao volume acumulado hoje (~2h30 entre natações e futebol), preservando qualidade do estímulo sem risco de sobrecarga.",
               "longo": false,
               "estrutura": [
                 {
