@@ -1,43 +1,43 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T18:14:52.559918Z",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T07:01:11.287165Z",
   "saude": {
-    "hrv": 64,
-    "hrv_7d": 33,
+    "hrv": 52,
+    "hrv_7d": 32,
     "hrv_status": "balanced",
     "hrv_baseline_low": 30,
     "hrv_baseline_high": 38,
-    "rhr": 64,
+    "rhr": 62,
     "rhr_baseline": null,
-    "sono_h": 6.0,
-    "sono_score": 57,
-    "sono_deep": 1.7,
+    "sono_h": 5.2,
+    "sono_score": 53,
+    "sono_deep": 2.0,
     "sono_rem": 0.0,
     "sono_awake": 4.0,
-    "body_battery": 46,
-    "stress_avg": 30,
-    "stress_rest": 36.66,
-    "atl": 255.0,
-    "ctl": 1022.0,
+    "body_battery": 41,
+    "stress_avg": 22,
+    "stress_rest": 51.27,
+    "atl": 308.0,
+    "ctl": 1233.0,
     "tsb": null,
     "acwr": null,
     "load_3d": null,
     "load_aerobic_low": 322.0,
-    "load_aerobic_high": 571.0,
-    "load_anaerobic": 129.0,
-    "load_total_month": 1022.0,
-    "load_target_low": "273–674",
-    "load_target_high": "460–861",
-    "training_status": "Improdutivo",
+    "load_aerobic_high": 728.0,
+    "load_anaerobic": 183.0,
+    "load_total_month": 1233.0,
+    "load_target_low": "263–663",
+    "load_target_high": "471–872",
+    "training_status": "Recuperação",
     "fitness_trend": "Estável",
     "training_readiness": null,
-    "vo2max": 49.0,
+    "vo2max": 48.0,
     "peso": null,
     "previsoes": {
-      "5K": 1375,
-      "10K": 2966,
-      "Meia": 6833,
-      "Maratona": 15247
+      "5K": 1381,
+      "10K": 2979,
+      "Meia": 6862,
+      "Maratona": 15299
     },
     "risco_lesao": "MODERADO",
     "risco_cor": "#FFB800",
@@ -55,32 +55,54 @@
     },
     "sono_alvo_h": 8.0,
     "sono_deita": "22:30",
-    "sono_deficit_h": 2.0
+    "sono_deficit_h": 2.8
   },
   "ontem": [],
-  "hoje": [
+  "hoje": [],
+  "amanha": [
     {
-      "icone": "🚴",
-      "nome": "Tempo Bike 3x12min",
-      "tipo": "bike",
-      "dur": "61min",
+      "icone": "🏃",
+      "nome": "Long Run Base",
+      "tipo": "run",
+      "dur": "65min",
       "dist": "—",
       "passos": [
-        "Três blocos de esforço em limiar aeróbico para aumentar eficiência na bike."
+        "Redução de 20min devido a treino não planejado em Z3/Z4 hoje, sono deficitário (5.2h, REM zero) e Body Battery 41 — preservar absorção da carga BASE sem risco de sobrecarga cumulativa."
       ]
     }
   ],
-  "amanha": [],
-  "hoje_feito": [],
+  "hoje_feito": [
+    {
+      "mod": "run",
+      "icone": "🏃",
+      "nome": "Erkrath Running",
+      "dist": "6.8km",
+      "dur": "34m38s",
+      "fc": 158.0,
+      "fc_max": 183.0,
+      "tss": null,
+      "np": 411.0,
+      "perf": "5:04/km",
+      "pl": "Pace",
+      "_dist_m": 6825.35009765625,
+      "_dur_s": 2078.117919921875,
+      "swolf": null,
+      "cad": 170.78125,
+      "cal": 546.0,
+      "aerobic_te": 4.199999809265137,
+      "anaerobic_te": 2.799999952316284,
+      "elev": 59.0
+    }
+  ],
   "semana": {
     "swim_km": 0,
     "swim_min": 0,
     "bike_km": 0,
     "bike_min": 0,
-    "run_km": 0,
-    "run_min": 0,
-    "total_tss": 0,
-    "n_treinos": 0
+    "run_km": 6.8,
+    "run_min": 34.6,
+    "total_tss": 0.0,
+    "n_treinos": 1
   },
   "semana_passada": {
     "swim_km": 0,
@@ -91,18 +113,14 @@
     "run_min": 109.0
   },
   "clima": {
-    "temp_max": 10.7,
-    "temp_min": 6.1,
+    "temp_max": 7.3,
+    "temp_min": 3.1,
     "chuva_pct": 100,
-    "vento_kmh": 23.8,
-    "temp_atual": 9.7,
+    "vento_kmh": 22.7,
+    "temp_atual": 3.5,
     "emoji": "🌧️"
   },
   "hrv_7dias": [
-    {
-      "date": "2026-12-04",
-      "value": 54.0
-    },
     {
       "date": "2026-12-05",
       "value": 67.0
@@ -126,13 +144,13 @@
     {
       "date": "2026-12-10",
       "value": 64.0
+    },
+    {
+      "date": "2026-12-11",
+      "value": 52.0
     }
   ],
   "vo2max_hist": [
-    {
-      "date": "2026-11-26",
-      "value": 48.2
-    },
     {
       "date": "2026-11-27",
       "value": 48.2
@@ -188,6 +206,10 @@
     {
       "date": "2026-12-10",
       "value": 49.0
+    },
+    {
+      "date": "2026-12-11",
+      "value": 48.0
     }
   ],
   "prs": [],
@@ -211,9 +233,20 @@
       "date": "2026-12-05",
       "sono": 7.8,
       "te": 3.3
+    },
+    {
+      "date": "2026-12-11",
+      "sono": 5.2,
+      "te": 4.2
     }
   ],
   "mes": {
+    "2026-12-11": {
+      "planejados": [],
+      "feitos": [
+        "🏃"
+      ]
+    },
     "2026-12-05": {
       "planejados": [
         "🏃"
@@ -360,20 +393,28 @@
     "fase": "BASE"
   },
   "insights": {
-    "frase": "HRV elevado, mas sono fragmentado exige execução controlada.",
-    "sec_readiness": "HRV de 64ms está 31ms acima da média 7d (33ms), sinalizando recuperação pontual acima do baseline (30-38ms) — leitura positiva mas isolada. RHR de 64bpm sem baseline comparativo limita interpretação. Sono crítico: 6h com score 57, REM 0.0h e apenas 1.7h de sono profundo — déficit de 2h compromete recuperação neural e hormonal. Body Battery 46/100 com stress médio 30 indica reserva energética moderada.",
+    "frase": "HRV elevado, mas sono compromete — execute com controle.",
+    "sec_readiness": "HRV de 52ms representa +20ms acima da média 7d (32ms), sinal positivo de recuperação autonômica — porém sono de 5.2h com score 53 e REM zerado compromete a recuperação neural real. Body Battery em 41/100 com stress médio baixo (22) indica reserva energética limitada; o ganho de HRV pode ser parcialmente artefatual dado o sono fragmentado.",
     "sec_treino_ontem": null,
-    "sec_carga": "Z1 (322) dentro do target (273-674) e Z2 (571) dentro do target (460-861) — distribuição aceitável no modelo mensal. Z3+ em 129 representa ~12.6% da carga total, tolerável mas deve ser monitorado em fase Base. CTL estimado de 1022 com status Garmin 'Improdutivo' e risco de lesão MODERADO indicam carga acumulada sem resposta adaptativa adequada — provável sinal de sono e recuperação insuficientes sistematicamente.",
-    "sec_hoje": "Treino planejado: Bike Tempo 3x12min (~61min). Ainda não executado. Com REM 0.0h e Body Battery 46, o componente de Tempo (Z3) deve ser executado com cautela — priorizar aderência à FC alvo e não intensidade percebida. Clima adverso (chuva 100%, 10.7°C, vento 23.8km/h) indica execução em rolo/trainer como primeira opção.",
-    "sec_ajuste": "Manter 61min totais mas limitar cada intervalo de Tempo a FC teto 158bpm (Z2 alto/Z3 baixo); potência alvo 200-215W nos blocos. Aquecimento e recuperação stritos em Z1 (<140bpm).",
-    "sec_alertas": "REM 0.0h é alerta fisiológico relevante — recuperação do SNC comprometida, aumenta risco de erro técnico e lesão por fadiga neuromuscular. Status 'Improdutivo' persistente sugere desbalanço carga/recuperação; priorizar sono (22:30, alvo 8h) como intervenção primária hoje.",
-    "sec_nutricao": "Pré-treino: 350kcal ~60-90min antes (CHO + proteína moderada); durante 61min: 500-600ml de fluido com eletrólitos, CHO opcional apenas se perceber queda de performance nos blocos. Pós-treino imediato: 30g proteína + CHO 60-80g para reparação e reposição de glicogênio.",
-    "sec_amanha": "Amanhã sem sessão agendada — correto dado REM ausente hoje e status de recuperação moderado. Manter descanso ativo ou mobilidade leve (<20min, Z1 absoluto) se houver necessidade psicológica de movimento. Prioridade máxima: sono de qualidade esta noite.",
-    "amanha_ajustado": [],
+    "sec_carga": "Z1 em 322 (dentro do target 263–663) e Z2 em 728 (dentro do target 471–872) — distribuição aparentemente adequada, mas Z3+ em 183 representa ~12% da carga total, ligeiramente elevado para fase BASE. CTL estimado em 1233 com ATL em 308 sugere desproporção metodológica nos valores — risco de lesão MODERADO deve ser monitorado. Volume semanal de apenas 6.8km de corrida e zero natação/bike indica semana incompleta.",
+    "sec_hoje": "O treino de hoje (Erkrath Running 6.8km em 34m38s) foi executado com FC média de 158bpm e pico de 183bpm — valores elevados para uma sessão sem planejamento formal, caracterizando esforço Z3/Z4 puro. TE aeróbico de 4.2 confirma carga significativa sobre o sistema cardiovascular; com sono deficitário de 5.2h e Body Battery 41, a intensidade real supera a capacidade de absorção do dia.",
+    "sec_ajuste": "Sessão já executada — sem ajuste possível. Para o restante do dia: FC deve retornar abaixo de 100bpm nas próximas 2h e nenhuma atividade adicional deve ser realizada.",
+    "sec_alertas": "FC máxima de 183bpm em sessão não planejada com sono de 5.2h e REM zero é sinal de alerta: risco de acúmulo de fadiga neuromuscular. Ausência de natação e bike na semana atual, combinada com corrida em alta intensidade, desequilibra a distribuição trimodal da carga na Semana 2 BASE.",
+    "sec_nutricao": "Pós-treino imediato (já executado): 30g de proteína + 60–80g de carboidrato para reparação e reposição de glicogênio. Hidratação mínima de 500ml nas próximas 2h dado o esforço em frio (7°C) e chuva — risco de desidratação subestimada em clima frio.",
+    "sec_amanha": "Long Run Base de 85min em Z2 deve ser mantido em estrutura, mas reduzido para 65min dado o déficit de sono acumulado (2.8h), treino não planejado de alta intensidade hoje (TE 4.2) e Body Battery comprometido. FC teto absoluto: 148bpm durante toda a sessão; qualquer drift acima exige redução de pace.",
+    "amanha_ajustado": [
+      {
+        "esporte": "run",
+        "tipo": "Long Run Base",
+        "duracao_min": 65,
+        "zona": "Z2",
+        "motivo_ajuste": "Redução de 20min devido a treino não planejado em Z3/Z4 hoje, sono deficitário (5.2h, REM zero) e Body Battery 41 — preservar absorção da carga BASE sem risco de sobrecarga cumulativa."
+      }
+    ],
     "status_readiness": "MODERADO",
     "status_carga": "ELEVADA",
-    "acao_hoje": "MANTER",
-    "analise_hoje": "Bike Tempo 3x12min é executável com as ressalvas de FC teto e execução em ambiente controlado (trainer) dado clima adverso. O HRV elevado pontual permite manter o estímulo, mas REM 0.0h exige monitoramento de percepção de esforço em tempo real.",
-    "alerta": "REM 0.0h esta noite — recuperação neural crítica ausente; dormir às 22:30 é obrigatório para evitar acúmulo de déficit cognitivo e hormonal."
+    "acao_hoje": "DESCANSO",
+    "analise_hoje": "Corrida de 6.8km executada em intensidade Z3/Z4 (FC 158/183bpm, TE 4.2) em dia sem planejamento e com sono criticamente baixo (5.2h, REM 0) — carga desproporcional ao contexto de recuperação, comprometendo a absorção da semana BASE.",
+    "alerta": "Treino não planejado em alta intensidade com sono de 5.2h e REM zero aumenta risco de fadiga acumulada — priorizar 8h de sono esta noite (deitar 22:30) para viabilizar Long Run amanhã."
   }
 }

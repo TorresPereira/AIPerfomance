@@ -439,9 +439,9 @@
             {
               "esporte": "run",
               "tipo": "Long Run Base",
-              "duracao_min": 85,
+              "duracao_min": 65,
               "zona": "Z2",
-              "descricao": "Corrida longa progressiva, ritmo Z2 constante — maior duração da semana para desenvolver resistência.",
+              "descricao": "Redução de 20min devido a treino não planejado em Z3/Z4 hoje, sono deficitário (5.2h, REM zero) e Body Battery 41 — preservar absorção da carga BASE sem risco de sobrecarga cumulativa.",
               "longo": true,
               "estrutura": null,
               "fixo": false
