@@ -467,9 +467,9 @@
             {
               "esporte": "bike",
               "tipo": "Long Ride Base",
-              "duracao_min": 110,
+              "duracao_min": 75,
               "zona": "Z2",
-              "descricao": "Pedalada longa em Z2 — semana de pico, maior volume do ciclo na bike.",
+              "descricao": "Redução de 110 para 75min dado Body Battery crítico hoje e ausência de confirmação de sono recuperador — condicional a BB > 40 amanhã, senão migrar para Z1 com FC teto 140bpm.",
               "longo": true,
               "estrutura": null,
               "fixo": false
