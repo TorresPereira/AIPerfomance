@@ -1,41 +1,43 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T07:01:21.050337Z",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T07:01:13.934039Z",
   "saude": {
-    "hrv": null,
-    "hrv_7d": null,
-    "hrv_status": null,
-    "rhr": 67,
+    "hrv": 51,
+    "hrv_7d": 32,
+    "hrv_status": "balanced",
+    "hrv_baseline_low": 30,
+    "hrv_baseline_high": 38,
+    "rhr": 68,
     "rhr_baseline": null,
-    "sono_h": 0.0,
-    "sono_score": null,
-    "sono_deep": 0.0,
-    "sono_rem": 0.0,
-    "sono_awake": 0.0,
-    "body_battery": 0,
-    "stress_avg": 26,
-    "stress_rest": 39.24,
-    "atl": null,
-    "ctl": null,
+    "sono_h": 6.1,
+    "sono_score": 53,
+    "sono_deep": 1.7,
+    "sono_rem": 0.3,
+    "sono_awake": 23.0,
+    "body_battery": 21,
+    "stress_avg": 37,
+    "stress_rest": 25.63,
+    "atl": 300.0,
+    "ctl": 1200.0,
     "tsb": null,
     "acwr": null,
     "load_3d": null,
-    "load_aerobic_low": null,
-    "load_aerobic_high": null,
-    "load_anaerobic": null,
-    "load_total_month": null,
-    "load_target_low": null,
-    "load_target_high": null,
-    "training_status": null,
-    "fitness_trend": null,
+    "load_aerobic_low": 417.0,
+    "load_aerobic_high": 599.0,
+    "load_anaerobic": 183.0,
+    "load_total_month": 1200.0,
+    "load_target_low": "259–659",
+    "load_target_high": "475–876",
+    "training_status": "Recuperação",
+    "fitness_trend": "Estável",
     "training_readiness": null,
-    "vo2max": null,
+    "vo2max": 47.6,
     "peso": null,
     "previsoes": {
-      "5K": 1392,
-      "10K": 3002,
-      "Meia": 6929,
-      "Maratona": 15436
+      "5K": 1402,
+      "10K": 3021,
+      "Meia": 6975,
+      "Maratona": 15538
     },
     "risco_lesao": "MODERADO",
     "risco_cor": "#FFB800",
@@ -53,22 +55,32 @@
     },
     "sono_alvo_h": 8.0,
     "sono_deita": "22:30",
-    "sono_deficit_h": null
+    "sono_deficit_h": 1.9
   },
-  "ontem": [],
-  "hoje": [
+  "ontem": [
     {
-      "icone": "🚴",
-      "nome": "Long Ride Base",
-      "tipo": "bike",
-      "dur": "75min",
-      "dist": "—",
-      "passos": [
-        "Redução de 110 para 75min dado Body Battery crítico hoje e ausência de confirmação de sono recuperador — condicional a BB > 40 amanhã, senão migrar para Z1 com FC teto 140bpm."
-      ]
+      "mod": "run",
+      "icone": "🏃",
+      "nome": "Erkrath Running",
+      "dist": "10.1km",
+      "dur": "1h06m",
+      "fc": 138.0,
+      "fc_max": 157.0,
+      "cal": 834.0,
+      "cad": 163.34375,
+      "tss": null,
+      "np": 322.0,
+      "swolf": null,
+      "aerobic_te": 3.4000000953674316,
+      "anaerobic_te": 0.0,
+      "elev": 85.0,
+      "perf": "6:33/km",
+      "pl": "Pace",
+      "_dist_m": 10129.9296875,
+      "_dur_s": 3981.865966796875
     }
   ],
-  "amanha": [
+  "hoje": [
     {
       "icone": "🏃",
       "nome": "Rodagem Fácil",
@@ -80,38 +92,46 @@
       ]
     }
   ],
+  "amanha": [
+    {
+      "icone": "🏃",
+      "nome": "Tempo Run 3x8min",
+      "tipo": "run",
+      "dur": "54min",
+      "dist": "—",
+      "passos": [
+        "Redução dos intervalos de 10 para 8min devido a sono deficitário acumulado e Body Battery baixo previsto para amanhã."
+      ]
+    }
+  ],
   "hoje_feito": [],
   "semana": {
     "swim_km": 0,
     "swim_min": 0,
     "bike_km": 0,
     "bike_min": 0,
-    "run_km": 6.8,
-    "run_min": 34.6,
-    "total_tss": 0.0,
-    "n_treinos": 1
+    "run_km": 0,
+    "run_min": 0,
+    "total_tss": 0,
+    "n_treinos": 0
   },
   "semana_passada": {
     "swim_km": 0,
     "swim_min": 0,
     "bike_km": 0,
     "bike_min": 0,
-    "run_km": 16.2,
-    "run_min": 109.0
+    "run_km": 17.0,
+    "run_min": 101.0
   },
   "clima": {
-    "temp_max": 8.5,
-    "temp_min": 3.4,
-    "chuva_pct": 100,
-    "vento_kmh": 19.4,
-    "temp_atual": 6.8,
+    "temp_max": 8.7,
+    "temp_min": 6.5,
+    "chuva_pct": 82,
+    "vento_kmh": 13.7,
+    "temp_atual": 6.6,
     "emoji": "🌧️"
   },
   "hrv_7dias": [
-    {
-      "date": "2026-12-07",
-      "value": 43.0
-    },
     {
       "date": "2026-12-08",
       "value": 65.0
@@ -134,18 +154,14 @@
     },
     {
       "date": "2026-12-13",
-      "value": null
+      "value": 75.0
+    },
+    {
+      "date": "2026-12-14",
+      "value": 51.0
     }
   ],
   "vo2max_hist": [
-    {
-      "date": "2026-11-28",
-      "value": 48.2
-    },
-    {
-      "date": "2026-11-29",
-      "value": 48.8
-    },
     {
       "date": "2026-11-30",
       "value": 48.8
@@ -197,6 +213,14 @@
     {
       "date": "2026-12-12",
       "value": 48.0
+    },
+    {
+      "date": "2026-12-13",
+      "value": 47.6
+    },
+    {
+      "date": "2026-12-14",
+      "value": 47.6
     }
   ],
   "prs": [],
@@ -220,9 +244,22 @@
       "date": "2026-12-11",
       "sono": 5.2,
       "te": 4.2
+    },
+    {
+      "date": "2026-12-13",
+      "sono": 7.5,
+      "te": 3.4
     }
   ],
   "mes": {
+    "2026-12-13": {
+      "planejados": [
+        "🚴"
+      ],
+      "feitos": [
+        "🏃"
+      ]
+    },
     "2026-12-11": {
       "planejados": [],
       "feitos": [
@@ -299,12 +336,6 @@
       ],
       "feitos": []
     },
-    "2026-12-13": {
-      "planejados": [
-        "🚴"
-      ],
-      "feitos": []
-    },
     "2026-12-14": {
       "planejados": [
         "🏃"
@@ -375,28 +406,28 @@
     "fase": "BASE"
   },
   "insights": {
-    "frase": "Consistência na base constrói o motor do race day.",
-    "sec_readiness": "Dados de HRV, sono e Body Battery indisponíveis — impossível quantificar prontidão fisiológica com precisão. RHR de 67 bpm é o único marcador disponível; sem baseline definido, não é possível avaliar desvio. Ausência de dados de sono (0.0h registradas) sugere falha de sincronização do dispositivo ou sono não rastreado — tratar com cautela.",
-    "sec_treino_ontem": null,
-    "sec_carga": "Dados de carga mensal (ATL, CTL, zonas) estão indisponíveis, impossibilitando análise de distribuição Z1/Z2/Z3 vs targets. Volume semanal até agora: apenas 6.8km de corrida — carga extremamente baixa para semana 3 de base. Risco de lesão classificado como MODERADO pelo sistema; atenção ao aumento súbito de carga após dias sem treino.",
-    "sec_hoje": "Long Ride Base de 75min ainda não executado. Dadas as condições climáticas severas (8.5°C máx, chuva 100%, vento 19.4km/h), a sessão deve ser realizada em ambiente indoor (rolo/trainer) como prioridade de segurança. Manter ritmo aeróbico leve a moderado, FC alvo 130–148 bpm (Z2 genérico sem zonas calibradas disponíveis), cadência 85–95 rpm.",
-    "sec_ajuste": "Executar os 75min integralmente no rolo em Z2 aeróbico, FC teto 148 bpm, sem blocos anaeróbicos. Eliminar exposição ao frio e chuva — risco de hipotermia e queda é inaceitável nessas condições.",
-    "sec_alertas": "Ausência de dados de HRV, sono e carga impede monitoramento fisiológico adequado — revisar sincronização do Garmin 965 imediatamente. Volume semanal muito baixo aumenta risco de desadaptação e lesão por retomada abrupta; progressão deve ser gradual nos próximos dias.",
-    "sec_nutricao": "Pré-treino: 350 kcal com predominância de CHO (~60g) 60–90min antes do Long Ride. Pós-treino: 30g de proteína em até 30min após a sessão; rehidratação mínima de 750–900ml (600ml/h × 75min + perdas pelo frio).",
-    "sec_amanha": "Rodagem Fácil de 45min em Z2 está adequada como sessão de continuidade após o Long Ride de hoje. Manter duração e zona conforme planejado — carga acumulada semanal ainda está baixa e não justifica redução. Priorizar FC abaixo de 145 bpm e terreno plano.",
+    "frase": "HRV elevado, mas sono fraco — execute com controle.",
+    "sec_readiness": "HRV de 51ms está 59% acima da média 7d (32ms), sinal positivo de recuperação aguda, mas baseline estreito (30–38ms) exige cautela. Sono de 6.1h com score 53, REM crítico de apenas 0.3h e déficit de 1.9h comprometem recuperação neural e hormonal. Body Battery em 21/100 indica reserva energética muito baixa apesar do HRV favorável — sinal contraditório que exige gestão de intensidade.",
+    "sec_treino_ontem": "Rodagem de 10.1km a 6:33/km com FC média 138bpm e TE aeróbico 3.4 indica carga moderada-alta para uma sessão base. Cadência de 163spm está abaixo do ideal (170–175spm), sugerindo passada longa e maior impacto por ciclo. FC máxima de 157bpm com potência média de 322W aponta possível drift no final da sessão — execução funcional, mas acima do alvo Z2 esperado.",
+    "sec_carga": "Z1 em 417 (dentro do target 259–659) e Z2 em 599 (dentro do target 475–876) mostram distribuição adequada, mas Z3+ em 183 começa a pressionar o teto aceitável para fase BASE. ATL/CTL ratio aparente é preocupante com ATL=300 vs CTL=1200 — provável erro de escala ou acumulação recente; risco de lesão classificado como MODERADO deve ser respeitado. Volume semanal zerado hoje reforça necessidade de sessão controlada.",
+    "sec_hoje": "Treino planejado é uma Rodagem Fácil de 45min — ainda não executado. Com Body Battery em 21/100 e sono deficitário, executar estritamente em Z1 (FC teto 140bpm) sem desvio. Clima com 8.7°C e 82% de chuva exige aquecimento prolongado (8–10min) e atenção ao resfriamento muscular.",
+    "sec_ajuste": "Manter 45min de rodagem, FC teto 138bpm, ritmo entre 6:30–7:00/km em Z1 puro. Nenhum estímulo Z2 ou acima — interromper se FC ultrapassar 142bpm por mais de 2min consecutivos.",
+    "sec_alertas": "Body Battery 21/100 combinado com REM de apenas 0.3h representa risco real de déficit de recuperação neural — evitar qualquer progressão de ritmo. Cadência baixa (163spm ontem) deve ser corrigida hoje, alvo mínimo 170spm para reduzir carga musculoesquelética.",
+    "sec_nutricao": "Pré-treino: 350kcal com carboidrato de baixo-médio IG 60min antes dado o treino leve (banana + aveia). Pós-treino: 30g de proteína em até 30min; hidratação 600ml/h mesmo em clima frio para compensar perdas respiratórias aumentadas pelo frio.",
+    "sec_amanha": "Tempo Run 3x10min em Z3 está planejado para amanhã, mas sono crônico deficitário e Body Battery baixo hoje são fatores de risco. Manter a sessão, porém reduzir os intervalos para 3x8min (de 10min) e limitar aquecimento+desaquecimento ao mínimo de 15min cada, totalizando 54min. FC teto nos blocos Z3: 165bpm.",
     "amanha_ajustado": [
       {
         "esporte": "run",
-        "tipo": "Rodagem Fácil",
-        "duracao_min": 45,
-        "zona": "Z2",
-        "motivo_ajuste": null
+        "tipo": "Tempo Run 3x8min",
+        "duracao_min": 54,
+        "zona": "Z3",
+        "motivo_ajuste": "Redução dos intervalos de 10 para 8min devido a sono deficitário acumulado e Body Battery baixo previsto para amanhã."
       }
     ],
     "status_readiness": "MODERADO",
-    "status_carga": "SUAVE",
+    "status_carga": "IDEAL",
     "acao_hoje": "MANTER",
-    "analise_hoje": "Long Ride Base de 75min deve ser realizado no rolo devido ao clima adverso extremo (chuva 100%, 8.5°C, vento forte); sessão viável e necessária para manter continuidade na semana 3 de base com volume ainda muito baixo.",
-    "alerta": "Dados críticos de HRV, sono e carga ausentes — sincronizar dispositivo Garmin 965 imediatamente para restaurar monitoramento fisiológico."
+    "analise_hoje": "Rodagem fácil de 45min ainda não executada — executar em Z1 estrito com FC teto 138bpm dada a baixa reserva energética (BB 21/100) e sono comprometido. Sessão válida para manutenção de estímulo aeróbico sem adicionar fadiga.",
+    "alerta": "Body Battery 21/100 com REM de 0.3h — qualquer drift de FC acima de 142bpm deve encerrar a sessão imediatamente."
   }
 }

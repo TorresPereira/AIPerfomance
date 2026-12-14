@@ -506,10 +506,10 @@
           "sessoes": [
             {
               "esporte": "run",
-              "tipo": "Tempo Run 3x10min",
-              "duracao_min": 65,
+              "tipo": "Tempo Run 3x8min",
+              "duracao_min": 54,
               "zona": "Z3",
-              "descricao": "Blocos em ritmo de limiar para melhorar economia de corrida e velocidade sustentada.",
+              "descricao": "Redução dos intervalos de 10 para 8min devido a sono deficitário acumulado e Body Battery baixo previsto para amanhã.",
               "longo": false,
               "estrutura": [
                 {
