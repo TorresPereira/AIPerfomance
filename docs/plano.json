@@ -574,7 +574,7 @@
             },
             {
               "esporte": "swim",
-              "tipo": "Natacao Base Tecnica",
+              "tipo": "Natacao",
               "duracao_min": 45,
               "zona": "Z2",
               "descricao": "Sessão fixa de natação — ênfase em drills de posição e series de 100m para manter forma de nado.",

@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T07:01:13.934039Z",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T07:01:26.968701Z",
   "saude": {
-    "hrv": 51,
-    "hrv_7d": 32,
+    "hrv": 48,
+    "hrv_7d": 31,
     "hrv_status": "balanced",
     "hrv_baseline_low": 30,
     "hrv_baseline_high": 38,
-    "rhr": 68,
+    "rhr": 66,
     "rhr_baseline": null,
-    "sono_h": 6.1,
-    "sono_score": 53,
-    "sono_deep": 1.7,
-    "sono_rem": 0.3,
-    "sono_awake": 23.0,
-    "body_battery": 21,
-    "stress_avg": 37,
-    "stress_rest": 25.63,
+    "sono_h": 8.0,
+    "sono_score": 65,
+    "sono_deep": 1.4,
+    "sono_rem": 0.5,
+    "sono_awake": 53.0,
+    "body_battery": 53,
+    "stress_avg": 19,
+    "stress_rest": 85.84,
     "atl": 300.0,
     "ctl": 1200.0,
     "tsb": null,
@@ -34,10 +34,10 @@
     "vo2max": 47.6,
     "peso": null,
     "previsoes": {
-      "5K": 1402,
-      "10K": 3021,
-      "Meia": 6975,
-      "Maratona": 15538
+      "5K": 1403,
+      "10K": 3025,
+      "Meia": 6987,
+      "Maratona": 15548
     },
     "risco_lesao": "MODERADO",
     "risco_cor": "#FFB800",
@@ -55,44 +55,10 @@
     },
     "sono_alvo_h": 8.0,
     "sono_deita": "22:30",
-    "sono_deficit_h": 1.9
+    "sono_deficit_h": 0.0
   },
-  "ontem": [
-    {
-      "mod": "run",
-      "icone": "🏃",
-      "nome": "Erkrath Running",
-      "dist": "10.1km",
-      "dur": "1h06m",
-      "fc": 138.0,
-      "fc_max": 157.0,
-      "cal": 834.0,
-      "cad": 163.34375,
-      "tss": null,
-      "np": 322.0,
-      "swolf": null,
-      "aerobic_te": 3.4000000953674316,
-      "anaerobic_te": 0.0,
-      "elev": 85.0,
-      "perf": "6:33/km",
-      "pl": "Pace",
-      "_dist_m": 10129.9296875,
-      "_dur_s": 3981.865966796875
-    }
-  ],
+  "ontem": [],
   "hoje": [
-    {
-      "icone": "🏃",
-      "nome": "Rodagem Fácil",
-      "tipo": "run",
-      "dur": "45min",
-      "dist": "—",
-      "passos": [
-        "Trote fácil de recuperação ativa após o long ride do domingo."
-      ]
-    }
-  ],
-  "amanha": [
     {
       "icone": "🏃",
       "nome": "Tempo Run 3x8min",
@@ -101,6 +67,38 @@
       "dist": "—",
       "passos": [
         "Redução dos intervalos de 10 para 8min devido a sono deficitário acumulado e Body Battery baixo previsto para amanhã."
+      ]
+    }
+  ],
+  "amanha": [
+    {
+      "icone": "🏊",
+      "nome": "Natacao",
+      "tipo": "swim",
+      "dur": "45min",
+      "dist": "—",
+      "passos": [
+        "Atividade fixa"
+      ]
+    },
+    {
+      "icone": "⚽",
+      "nome": "Futebol",
+      "tipo": "futebol",
+      "dur": "60min",
+      "dist": "—",
+      "passos": [
+        "Atividade fixa"
+      ]
+    },
+    {
+      "icone": "🏊",
+      "nome": "Natacao",
+      "tipo": "swim",
+      "dur": "45min",
+      "dist": "—",
+      "passos": [
+        "Sessão fixa de natação — ênfase em drills de posição e series de 100m para manter forma de nado."
       ]
     }
   ],
@@ -124,18 +122,14 @@
     "run_min": 101.0
   },
   "clima": {
-    "temp_max": 8.7,
-    "temp_min": 6.5,
-    "chuva_pct": 82,
-    "vento_kmh": 13.7,
-    "temp_atual": 6.6,
+    "temp_max": 11.1,
+    "temp_min": 8.9,
+    "chuva_pct": 22,
+    "vento_kmh": 15.8,
+    "temp_atual": 9.9,
     "emoji": "🌧️"
   },
   "hrv_7dias": [
-    {
-      "date": "2026-12-08",
-      "value": 65.0
-    },
     {
       "date": "2026-12-09",
       "value": 49.0
@@ -159,13 +153,13 @@
     {
       "date": "2026-12-14",
       "value": 51.0
+    },
+    {
+      "date": "2026-12-15",
+      "value": 48.0
     }
   ],
   "vo2max_hist": [
-    {
-      "date": "2026-11-30",
-      "value": 48.8
-    },
     {
       "date": "2026-12-01",
       "value": 48.8
@@ -220,6 +214,10 @@
     },
     {
       "date": "2026-12-14",
+      "value": 47.6
+    },
+    {
+      "date": "2026-12-15",
       "value": 47.6
     }
   ],
@@ -406,28 +404,35 @@
     "fase": "BASE"
   },
   "insights": {
-    "frase": "HRV elevado, mas sono fraco — execute com controle.",
-    "sec_readiness": "HRV de 51ms está 59% acima da média 7d (32ms), sinal positivo de recuperação aguda, mas baseline estreito (30–38ms) exige cautela. Sono de 6.1h com score 53, REM crítico de apenas 0.3h e déficit de 1.9h comprometem recuperação neural e hormonal. Body Battery em 21/100 indica reserva energética muito baixa apesar do HRV favorável — sinal contraditório que exige gestão de intensidade.",
-    "sec_treino_ontem": "Rodagem de 10.1km a 6:33/km com FC média 138bpm e TE aeróbico 3.4 indica carga moderada-alta para uma sessão base. Cadência de 163spm está abaixo do ideal (170–175spm), sugerindo passada longa e maior impacto por ciclo. FC máxima de 157bpm com potência média de 322W aponta possível drift no final da sessão — execução funcional, mas acima do alvo Z2 esperado.",
-    "sec_carga": "Z1 em 417 (dentro do target 259–659) e Z2 em 599 (dentro do target 475–876) mostram distribuição adequada, mas Z3+ em 183 começa a pressionar o teto aceitável para fase BASE. ATL/CTL ratio aparente é preocupante com ATL=300 vs CTL=1200 — provável erro de escala ou acumulação recente; risco de lesão classificado como MODERADO deve ser respeitado. Volume semanal zerado hoje reforça necessidade de sessão controlada.",
-    "sec_hoje": "Treino planejado é uma Rodagem Fácil de 45min — ainda não executado. Com Body Battery em 21/100 e sono deficitário, executar estritamente em Z1 (FC teto 140bpm) sem desvio. Clima com 8.7°C e 82% de chuva exige aquecimento prolongado (8–10min) e atenção ao resfriamento muscular.",
-    "sec_ajuste": "Manter 45min de rodagem, FC teto 138bpm, ritmo entre 6:30–7:00/km em Z1 puro. Nenhum estímulo Z2 ou acima — interromper se FC ultrapassar 142bpm por mais de 2min consecutivos.",
-    "sec_alertas": "Body Battery 21/100 combinado com REM de apenas 0.3h representa risco real de déficit de recuperação neural — evitar qualquer progressão de ritmo. Cadência baixa (163spm ontem) deve ser corrigida hoje, alvo mínimo 170spm para reduzir carga musculoesquelética.",
-    "sec_nutricao": "Pré-treino: 350kcal com carboidrato de baixo-médio IG 60min antes dado o treino leve (banana + aveia). Pós-treino: 30g de proteína em até 30min; hidratação 600ml/h mesmo em clima frio para compensar perdas respiratórias aumentadas pelo frio.",
-    "sec_amanha": "Tempo Run 3x10min em Z3 está planejado para amanhã, mas sono crônico deficitário e Body Battery baixo hoje são fatores de risco. Manter a sessão, porém reduzir os intervalos para 3x8min (de 10min) e limitar aquecimento+desaquecimento ao mínimo de 15min cada, totalizando 54min. FC teto nos blocos Z3: 165bpm.",
+    "frase": "HRV elevado: janela aberta, execute com precisão.",
+    "sec_readiness": "HRV de 48ms representa +17ms acima da média 7d (31ms) e está acima do baseline (30–38ms), indicando recuperação autonômica sólida. Sono de 8h sem déficit, porém qualidade comprometida: deep sleep 1.4h e REM apenas 0.5h abaixo do ideal, score 65. Body Battery 53/100 com stress médio baixo (19) — estado funcional adequado para treino moderado.",
+    "sec_treino_ontem": null,
+    "sec_carga": "Z1 em 417 (dentro do target 259–659) e Z2 em 599 (dentro do target 475–876) — distribuição mensal tecnicamente adequada para fase Base. Z3+ em 183 representa 15.3% da carga total, aceitável mas deve ser monitorado. ATL 300 vs CTL 1200 indica rácio de fadiga aguda/crônica baixo; volume semanal zerado nos 3 esportes é inconsistente com CTL elevado — dado provavelmente acumulado de semanas anteriores. Risco de lesão MODERADO requer atenção na retomada.",
+    "sec_hoje": "Treino planejado: Tempo Run 3x8min (54min total) — ainda não executado. Executar os 3 blocos de 8min em Z2 firme (FC 145–155bpm), com aquecimento de 10min em Z1 e recuperação ativa de 3–4min entre repetições. Dado o REM baixo (0.5h), monitorar HR drift nos últimos 2min de cada bloco como indicador de fadiga neuromuscular.",
+    "sec_ajuste": "Manter 54min conforme planejado, limitando FC teto a 155bpm durante os blocos de tempo. Intervalo de recuperação mínimo de 3min entre repetições; interromper se FC não recuperar abaixo de 130bpm no intervalo.",
+    "sec_alertas": "REM sleep crítico (0.5h): capacidade de recuperação neural reduzida — evitar intensidade acima de Z2 hoje. Monitorar HR drift no 3º bloco de tempo; se desvio >8bpm em relação ao 1º bloco, encerrar antecipadamente.",
+    "sec_nutricao": "Pré-treino: 350kcal com CHO de absorção mista ~60–90min antes; durante 54min em Z2 hidratação 600ml sem necessidade de gel. Pós-treino: 30g proteína + CHO de reposição nos primeiros 30min para otimizar glicogênio e síntese proteica.",
+    "sec_amanha": "Amanhã há dupla de natação (45min + 45min Técnica Base Z2) mais futebol 60min — carga total relevante. Considerando sono de qualidade baixa hoje e treino de corrida, manter as sessões de natação mas reduzir a segunda sessão para 35min focando exclusivamente técnica Z1-Z2. Futebol é sessão fixa, mantida.",
     "amanha_ajustado": [
       {
-        "esporte": "run",
-        "tipo": "Tempo Run 3x8min",
-        "duracao_min": 54,
-        "zona": "Z3",
-        "motivo_ajuste": "Redução dos intervalos de 10 para 8min devido a sono deficitário acumulado e Body Battery baixo previsto para amanhã."
+        "esporte": "swim",
+        "tipo": "Natacao",
+        "duracao_min": 45,
+        "zona": "Z2",
+        "motivo_ajuste": null
+      },
+      {
+        "esporte": "swim",
+        "tipo": "Natacao Base Tecnica",
+        "duracao_min": 35,
+        "zona": "Z1",
+        "motivo_ajuste": "Redução de 10min e rebaixamento para Z1 dado REM baixo e carga acumulada do dia anterior com corrida de tempo."
       }
     ],
-    "status_readiness": "MODERADO",
-    "status_carga": "IDEAL",
+    "status_readiness": "BOM",
+    "status_carga": "SUAVE",
     "acao_hoje": "MANTER",
-    "analise_hoje": "Rodagem fácil de 45min ainda não executada — executar em Z1 estrito com FC teto 138bpm dada a baixa reserva energética (BB 21/100) e sono comprometido. Sessão válida para manutenção de estímulo aeróbico sem adicionar fadiga.",
-    "alerta": "Body Battery 21/100 com REM de 0.3h — qualquer drift de FC acima de 142bpm deve encerrar a sessão imediatamente."
+    "analise_hoje": "Tempo Run 3x8min em Z2 é adequado ao estado de readiness — HRV elevado favorece resposta aeróbica, mas REM 0.5h exige controle rigoroso de intensidade para evitar sobrecarga do SNC. Executar conforme planejado com FC teto 155bpm.",
+    "alerta": "REM sleep 0.5h (crítico): risco de desempenho degradado e recuperação neural insuficiente — manter Z2 estrito e não ultrapassar FC 155bpm em nenhum momento do treino."
   }
 }
