@@ -594,10 +594,10 @@
           "sessoes": [
             {
               "esporte": "bike",
-              "tipo": "Tempo Bike 2x20min",
-              "duracao_min": 65,
+              "tipo": "Tempo Bike 1x20min",
+              "duracao_min": 50,
               "zona": "Z3",
-              "descricao": "Dois blocos longos em Z3 — semana de pico de intensidade na bike.",
+              "descricao": "Redução de 2x20min para 1x20min devido a sobrecarga Garmin ativa, Body Battery baixo e sono deficitário acumulado — preservar qualidade do estímulo único em vez de acumular fadiga com volume excessivo.",
               "longo": false,
               "estrutura": [
                 {

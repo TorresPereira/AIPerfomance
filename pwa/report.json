@@ -1,43 +1,43 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T07:01:26.968701Z",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T07:01:53.650430Z",
   "saude": {
-    "hrv": 48,
-    "hrv_7d": 31,
+    "hrv": 51,
+    "hrv_7d": 30,
     "hrv_status": "balanced",
     "hrv_baseline_low": 30,
     "hrv_baseline_high": 38,
-    "rhr": 66,
+    "rhr": 65,
     "rhr_baseline": null,
-    "sono_h": 8.0,
+    "sono_h": 6.1,
     "sono_score": 65,
     "sono_deep": 1.4,
-    "sono_rem": 0.5,
-    "sono_awake": 53.0,
-    "body_battery": 53,
-    "stress_avg": 19,
-    "stress_rest": 85.84,
-    "atl": 300.0,
-    "ctl": 1200.0,
+    "sono_rem": 0.6,
+    "sono_awake": 13.0,
+    "body_battery": 32,
+    "stress_avg": 26,
+    "stress_rest": 46.74,
+    "atl": 348.0,
+    "ctl": 1390.0,
     "tsb": null,
     "acwr": null,
     "load_3d": null,
-    "load_aerobic_low": 417.0,
-    "load_aerobic_high": 599.0,
+    "load_aerobic_low": 452.0,
+    "load_aerobic_high": 755.0,
     "load_anaerobic": 183.0,
-    "load_total_month": 1200.0,
+    "load_total_month": 1390.0,
     "load_target_low": "259–659",
     "load_target_high": "475–876",
-    "training_status": "Recuperação",
+    "training_status": "Sobrecarga",
     "fitness_trend": "Estável",
     "training_readiness": null,
-    "vo2max": 47.6,
+    "vo2max": 47.5,
     "peso": null,
     "previsoes": {
-      "5K": 1403,
-      "10K": 3025,
-      "Meia": 6987,
-      "Maratona": 15548
+      "5K": 1394,
+      "10K": 3011,
+      "Meia": 6957,
+      "Maratona": 15422
     },
     "risco_lesao": "MODERADO",
     "risco_cor": "#FFB800",
@@ -55,22 +55,32 @@
     },
     "sono_alvo_h": 8.0,
     "sono_deita": "22:30",
-    "sono_deficit_h": 0.0
+    "sono_deficit_h": 1.9
   },
-  "ontem": [],
-  "hoje": [
+  "ontem": [
     {
+      "mod": "run",
       "icone": "🏃",
-      "nome": "Tempo Run 3x8min",
-      "tipo": "run",
-      "dur": "54min",
-      "dist": "—",
-      "passos": [
-        "Redução dos intervalos de 10 para 8min devido a sono deficitário acumulado e Body Battery baixo previsto para amanhã."
-      ]
+      "nome": "Erkrath - Corrida · Tempo Run 3x8min",
+      "dist": "6.9km",
+      "dur": "37m11s",
+      "fc": 158.0,
+      "fc_max": 174.0,
+      "cal": 562.0,
+      "cad": 169.828125,
+      "tss": null,
+      "np": 379.0,
+      "swolf": null,
+      "aerobic_te": 4.099999904632568,
+      "anaerobic_te": 0.0,
+      "elev": 47.0,
+      "perf": "5:21/km",
+      "pl": "Pace",
+      "_dist_m": 6939.43994140625,
+      "_dur_s": 2231.90087890625
     }
   ],
-  "amanha": [
+  "hoje": [
     {
       "icone": "🏊",
       "nome": "Natacao",
@@ -102,16 +112,50 @@
       ]
     }
   ],
-  "hoje_feito": [],
+  "amanha": [
+    {
+      "icone": "🚴",
+      "nome": "Tempo Bike 1x20min",
+      "tipo": "bike",
+      "dur": "50min",
+      "dist": "—",
+      "passos": [
+        "Redução de 2x20min para 1x20min devido a sobrecarga Garmin ativa, Body Battery baixo e sono deficitário acumulado — preservar qualidade do estímulo único em vez de acumular fadiga com volume excessivo."
+      ]
+    }
+  ],
+  "hoje_feito": [
+    {
+      "mod": "swim",
+      "icone": "🏊",
+      "nome": "Pool Swim",
+      "dist": "1500m",
+      "dur": "42m52s",
+      "fc": 123.0,
+      "fc_max": 144.0,
+      "tss": null,
+      "np": null,
+      "perf": "2:51/100m",
+      "pl": "Pace",
+      "_dist_m": 1500.0,
+      "_dur_s": 2572.884033203125,
+      "swolf": 12.899999618530273,
+      "cad": null,
+      "cal": 424.0,
+      "aerobic_te": 2.200000047683716,
+      "anaerobic_te": 0.4000000059604645,
+      "elev": null
+    }
+  ],
   "semana": {
-    "swim_km": 0,
-    "swim_min": 0,
+    "swim_km": 1.5,
+    "swim_min": 42.9,
     "bike_km": 0,
     "bike_min": 0,
-    "run_km": 0,
-    "run_min": 0,
-    "total_tss": 0,
-    "n_treinos": 0
+    "run_km": 6.9,
+    "run_min": 37.2,
+    "total_tss": 0.0,
+    "n_treinos": 2
   },
   "semana_passada": {
     "swim_km": 0,
@@ -122,18 +166,14 @@
     "run_min": 101.0
   },
   "clima": {
-    "temp_max": 11.1,
-    "temp_min": 8.9,
-    "chuva_pct": 22,
-    "vento_kmh": 15.8,
-    "temp_atual": 9.9,
-    "emoji": "🌧️"
+    "temp_max": 10.9,
+    "temp_min": 5.5,
+    "chuva_pct": 0,
+    "vento_kmh": 19.1,
+    "temp_atual": 8.0,
+    "emoji": "🌤️"
   },
   "hrv_7dias": [
-    {
-      "date": "2026-12-09",
-      "value": 49.0
-    },
     {
       "date": "2026-12-10",
       "value": 64.0
@@ -157,13 +197,13 @@
     {
       "date": "2026-12-15",
       "value": 48.0
+    },
+    {
+      "date": "2026-12-16",
+      "value": 51.0
     }
   ],
   "vo2max_hist": [
-    {
-      "date": "2026-12-01",
-      "value": 48.8
-    },
     {
       "date": "2026-12-02",
       "value": 48.8
@@ -218,16 +258,15 @@
     },
     {
       "date": "2026-12-15",
-      "value": 47.6
+      "value": 47.5
+    },
+    {
+      "date": "2026-12-16",
+      "value": 47.5
     }
   ],
   "prs": [],
   "sono_performance": [
-    {
-      "date": "2026-12-02",
-      "sono": 7.0,
-      "te": 1.5
-    },
     {
       "date": "2026-12-03",
       "sono": 6.3,
@@ -247,9 +286,37 @@
       "date": "2026-12-13",
       "sono": 7.5,
       "te": 3.4
+    },
+    {
+      "date": "2026-12-15",
+      "sono": 8.0,
+      "te": 4.1
+    },
+    {
+      "date": "2026-12-16",
+      "sono": 6.1,
+      "te": 2.2
     }
   ],
   "mes": {
+    "2026-12-16": {
+      "planejados": [
+        "🏊",
+        "⚡",
+        "🏊"
+      ],
+      "feitos": [
+        "🏊"
+      ]
+    },
+    "2026-12-15": {
+      "planejados": [
+        "🏃"
+      ],
+      "feitos": [
+        "🏃"
+      ]
+    },
     "2026-12-13": {
       "planejados": [
         "🚴"
@@ -340,20 +407,6 @@
       ],
       "feitos": []
     },
-    "2026-12-15": {
-      "planejados": [
-        "🏃"
-      ],
-      "feitos": []
-    },
-    "2026-12-16": {
-      "planejados": [
-        "🏊",
-        "⚡",
-        "🏊"
-      ],
-      "feitos": []
-    },
     "2026-12-17": {
       "planejados": [
         "🚴"
@@ -404,35 +457,28 @@
     "fase": "BASE"
   },
   "insights": {
-    "frase": "HRV elevado: janela aberta, execute com precisão.",
-    "sec_readiness": "HRV de 48ms representa +17ms acima da média 7d (31ms) e está acima do baseline (30–38ms), indicando recuperação autonômica sólida. Sono de 8h sem déficit, porém qualidade comprometida: deep sleep 1.4h e REM apenas 0.5h abaixo do ideal, score 65. Body Battery 53/100 com stress médio baixo (19) — estado funcional adequado para treino moderado.",
-    "sec_treino_ontem": null,
-    "sec_carga": "Z1 em 417 (dentro do target 259–659) e Z2 em 599 (dentro do target 475–876) — distribuição mensal tecnicamente adequada para fase Base. Z3+ em 183 representa 15.3% da carga total, aceitável mas deve ser monitorado. ATL 300 vs CTL 1200 indica rácio de fadiga aguda/crônica baixo; volume semanal zerado nos 3 esportes é inconsistente com CTL elevado — dado provavelmente acumulado de semanas anteriores. Risco de lesão MODERADO requer atenção na retomada.",
-    "sec_hoje": "Treino planejado: Tempo Run 3x8min (54min total) — ainda não executado. Executar os 3 blocos de 8min em Z2 firme (FC 145–155bpm), com aquecimento de 10min em Z1 e recuperação ativa de 3–4min entre repetições. Dado o REM baixo (0.5h), monitorar HR drift nos últimos 2min de cada bloco como indicador de fadiga neuromuscular.",
-    "sec_ajuste": "Manter 54min conforme planejado, limitando FC teto a 155bpm durante os blocos de tempo. Intervalo de recuperação mínimo de 3min entre repetições; interromper se FC não recuperar abaixo de 130bpm no intervalo.",
-    "sec_alertas": "REM sleep crítico (0.5h): capacidade de recuperação neural reduzida — evitar intensidade acima de Z2 hoje. Monitorar HR drift no 3º bloco de tempo; se desvio >8bpm em relação ao 1º bloco, encerrar antecipadamente.",
-    "sec_nutricao": "Pré-treino: 350kcal com CHO de absorção mista ~60–90min antes; durante 54min em Z2 hidratação 600ml sem necessidade de gel. Pós-treino: 30g proteína + CHO de reposição nos primeiros 30min para otimizar glicogênio e síntese proteica.",
-    "sec_amanha": "Amanhã há dupla de natação (45min + 45min Técnica Base Z2) mais futebol 60min — carga total relevante. Considerando sono de qualidade baixa hoje e treino de corrida, manter as sessões de natação mas reduzir a segunda sessão para 35min focando exclusivamente técnica Z1-Z2. Futebol é sessão fixa, mantida.",
+    "frase": "HRV elevado, mas corpo ainda pede cautela amanhã.",
+    "sec_readiness": "HRV de 51ms representa +21ms vs média 7d (30ms), sinal positivo de recuperação aguda, mas baseline histórico é baixo (30–38ms), indicando adaptação ainda em curso. Sono insuficiente: 6.1h com score 65, apenas 1.4h deep e 0.6h REM — déficit de 1.9h compromete recuperação estrutural. Body Battery em 32/100 com stress médio 26 confirma reserva energética limitada para esforços intensos hoje.",
+    "sec_treino_ontem": "Tempo Run 3x8min executado com FC média 158bpm (max 174bpm) e pace 5:21/km — esforço claramente em Z3/Z4, TE aeróbico 4.1 indica estímulo significativo. Potência de corrida 379W e cadência 169spm são valores consistentes para a intensidade. Ponto crítico: FC máxima de 174bpm sugere deriva ao final dos blocos, indicando acúmulo de fadiga neuromuscular relevante para hoje.",
+    "sec_carga": "Z1 em 452 (dentro do target 259–659) e Z2 em 755 (dentro do target 475–876), mas Z3+ em 183 com status Garmin de Sobrecarga sinaliza intensidade acumulada acima do tolerável nesta fase BASE. CTL estimado de 1390 com ATL 348 aponta desequilíbrio — risco de lesão classificado como MODERADO deve ser tratado com seriedade. Volume semanal muito baixo em bike (0km) gera assimetria modal perigosa antes de Tempo Bike amanhã.",
+    "sec_hoje": "Natação de 1500m em 42m52s já executada: pace 2:51/100m, FC 123bpm, SWOLF 12.9 e TE 2.2 — sessão leve, dentro do esperado para Z1/Z2, sem sobrecarga. Futebol (60min) e segunda natação ainda constam como planejados: o futebol representa risco real de impacto e esforço anaeróbico não controlado em dia de Body Battery 32 — avaliar cancelamento. Segunda natação pode ser mantida se executada em Z1 puro.",
+    "sec_ajuste": "Cancelar futebol (60min) — modalidade de impacto imprevisível incompatível com Body Battery 32 e sobrecarga Garmin. Segunda natação: manter máximo 30min em Z1, FC teto 130bpm, foco técnico sem blocos intensos.",
+    "sec_alertas": "Sobrecarga Garmin ativa combinada com sono deficitário (6.1h, REM apenas 0.6h) e Body Battery 32 configuram janela de risco para amanhã. FC máxima de 174bpm ontem no Tempo Run indica proximidade do limiar anaeróbico — acumulação de lactato residual pode comprometer qualidade do Tempo Bike. Monitorar sinais de fadiga durante aquecimento amanhã.",
+    "sec_nutricao": "Hoje sem treino de alta demanda: priorizar 350kcal pré (carboidrato complexo + proteína) e 30g proteína pós-natação para reparação muscular pós-Tempo Run de ontem. Hidratação mínima 2.0L ao longo do dia dado clima frio (10.9°C) com tendência a subestimar necessidade hídrica; dormir às 22:30 para buscar as 8h alvo e reduzir déficit atual.",
+    "sec_amanha": "Tempo Bike 2x20min em Z3 está planejado para 65min — com Body Battery projetado baixo, sono deficitário acumulado e status de Sobrecarga, manter a sessão mas reduzir para 1x20min Z3 + aquecimento/desaquecimento totalizando 50min. FC teto nos blocos: 158bpm; potência alvo Z3 estimada 220–240W. Se FC não estabilizar nos primeiros 5min do bloco, converter para Z2 e encerrar.",
     "amanha_ajustado": [
       {
-        "esporte": "swim",
-        "tipo": "Natacao",
-        "duracao_min": 45,
-        "zona": "Z2",
-        "motivo_ajuste": null
-      },
-      {
-        "esporte": "swim",
-        "tipo": "Natacao Base Tecnica",
-        "duracao_min": 35,
-        "zona": "Z1",
-        "motivo_ajuste": "Redução de 10min e rebaixamento para Z1 dado REM baixo e carga acumulada do dia anterior com corrida de tempo."
+        "esporte": "bike",
+        "tipo": "Tempo Bike 1x20min",
+        "duracao_min": 50,
+        "zona": "Z3",
+        "motivo_ajuste": "Redução de 2x20min para 1x20min devido a sobrecarga Garmin ativa, Body Battery baixo e sono deficitário acumulado — preservar qualidade do estímulo único em vez de acumular fadiga com volume excessivo."
       }
     ],
-    "status_readiness": "BOM",
-    "status_carga": "SUAVE",
-    "acao_hoje": "MANTER",
-    "analise_hoje": "Tempo Run 3x8min em Z2 é adequado ao estado de readiness — HRV elevado favorece resposta aeróbica, mas REM 0.5h exige controle rigoroso de intensidade para evitar sobrecarga do SNC. Executar conforme planejado com FC teto 155bpm.",
-    "alerta": "REM sleep 0.5h (crítico): risco de desempenho degradado e recuperação neural insuficiente — manter Z2 estrito e não ultrapassar FC 155bpm em nenhum momento do treino."
+    "status_readiness": "MODERADO",
+    "status_carga": "SOBRECARGA",
+    "acao_hoje": "REDUZIR 20%",
+    "analise_hoje": "Natação já executada foi adequada (Z1-Z2, TE 2.2, sem sobrecarga). Futebol deve ser cancelado por risco de esforço anaeróbico não controlado em dia de baixa reserva; segunda natação pode ser mantida em volume reduzido e Z1 puro.",
+    "alerta": "Sobrecarga Garmin ativa + Body Battery 32 + sono REM crítico (0.6h): evitar qualquer esforço Z3+ hoje para proteger qualidade do Tempo Bike amanhã."
   }
 }
