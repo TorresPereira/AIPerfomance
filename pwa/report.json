@@ -1,43 +1,41 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T07:01:12.418395Z",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T07:01:21.211474Z",
   "saude": {
-    "hrv": 45,
-    "hrv_7d": 29,
-    "hrv_status": "unbalanced",
-    "hrv_baseline_low": 30,
-    "hrv_baseline_high": 38,
-    "rhr": 63,
+    "hrv": null,
+    "hrv_7d": null,
+    "hrv_status": null,
+    "rhr": 69,
     "rhr_baseline": null,
-    "sono_h": 7.3,
-    "sono_score": 66,
-    "sono_deep": 1.6,
-    "sono_rem": 0.4,
-    "sono_awake": 22.0,
-    "body_battery": 47,
-    "stress_avg": 23,
-    "stress_rest": 64.42,
-    "atl": 341.0,
-    "ctl": 1362.0,
+    "sono_h": 0.0,
+    "sono_score": null,
+    "sono_deep": 0.0,
+    "sono_rem": 0.0,
+    "sono_awake": 0.0,
+    "body_battery": 22,
+    "stress_avg": 25,
+    "stress_rest": 55.45,
+    "atl": null,
+    "ctl": null,
     "tsb": null,
     "acwr": null,
     "load_3d": null,
-    "load_aerobic_low": 424.0,
-    "load_aerobic_high": 755.0,
-    "load_anaerobic": 183.0,
-    "load_total_month": 1362.0,
-    "load_target_low": "259–659",
-    "load_target_high": "475–876",
-    "training_status": "Sobrecarga",
-    "fitness_trend": "Estável",
+    "load_aerobic_low": null,
+    "load_aerobic_high": null,
+    "load_anaerobic": null,
+    "load_total_month": null,
+    "load_target_low": null,
+    "load_target_high": null,
+    "training_status": null,
+    "fitness_trend": null,
     "training_readiness": null,
-    "vo2max": 47.5,
+    "vo2max": null,
     "peso": null,
     "previsoes": {
-      "5K": 1394,
-      "10K": 3014,
-      "Meia": 6967,
-      "Maratona": 15426
+      "5K": 1400,
+      "10K": 3031,
+      "Meia": 6997,
+      "Maratona": 15501
     },
     "risco_lesao": "MODERADO",
     "risco_cor": "#FFB800",
@@ -55,75 +53,54 @@
     },
     "sono_alvo_h": 8.0,
     "sono_deita": "22:30",
-    "sono_deficit_h": 0.7
+    "sono_deficit_h": null
   },
   "ontem": [
     {
-      "mod": "bike",
-      "icone": "🚴",
-      "nome": "Erkrath eBiking",
-      "dist": "9.0km",
-      "dur": "23m34s",
-      "fc": 124.0,
-      "fc_max": 139.0,
-      "cal": 243.0,
-      "cad": 67.0,
+      "mod": "run",
+      "icone": "🏃",
+      "nome": "Erkrath Running",
+      "dist": "5.4km",
+      "dur": "38m57s",
+      "fc": 140.0,
+      "fc_max": 178.0,
+      "cal": 472.0,
+      "cad": 161.984375,
       "tss": null,
-      "np": null,
+      "np": 309.0,
       "swolf": null,
-      "aerobic_te": 2.0,
-      "anaerobic_te": 0.0,
-      "elev": 60.0,
-      "perf": "22.8km/h",
-      "pl": "Velocidade",
-      "_dist_m": 8971.26953125,
-      "_dur_s": 1414.6070556640625
-    },
-    {
-      "mod": "swim",
-      "icone": "🏊",
-      "nome": "Pool Swim",
-      "dist": "1500m",
-      "dur": "42m52s",
-      "fc": 123.0,
-      "fc_max": 144.0,
-      "cal": 424.0,
-      "cad": null,
-      "tss": null,
-      "np": null,
-      "swolf": 12.899999618530273,
-      "aerobic_te": 2.200000047683716,
-      "anaerobic_te": 0.4000000059604645,
-      "elev": null,
-      "perf": "2:51/100m",
+      "aerobic_te": 3.0,
+      "anaerobic_te": 0.30000001192092896,
+      "elev": 118.0,
+      "perf": "7:11/km",
       "pl": "Pace",
-      "_dist_m": 1500.0,
-      "_dur_s": 2572.884033203125
+      "_dist_m": 5422.259765625,
+      "_dur_s": 2337.112060546875
     }
   ],
-  "hoje": [
+  "hoje": [],
+  "amanha": [
     {
-      "icone": "🚴",
-      "nome": "Tempo Bike 1x20min",
-      "tipo": "bike",
-      "dur": "50min",
+      "icone": "🏃",
+      "nome": "Long Run Base",
+      "tipo": "run",
+      "dur": "70min",
       "dist": "—",
       "passos": [
-        "Redução de 2x20min para 1x20min devido a sobrecarga Garmin ativa, Body Battery baixo e sono deficitário acumulado — preservar qualidade do estímulo único em vez de acumular fadiga com volume excessivo."
+        "Body Battery 22/100 e sono insuficiente registrado exigem redução de 95min para 70min; manter Z2 estrito com FC teto 145bpm para não comprometer recuperação semanal."
       ]
     }
   ],
-  "amanha": [],
   "hoje_feito": [],
   "semana": {
     "swim_km": 1.5,
     "swim_min": 42.9,
     "bike_km": 9.0,
     "bike_min": 23.6,
-    "run_km": 6.9,
-    "run_min": 37.2,
+    "run_km": 12.4,
+    "run_min": 76.2,
     "total_tss": 0.0,
-    "n_treinos": 3
+    "n_treinos": 4
   },
   "semana_passada": {
     "swim_km": 0,
@@ -134,18 +111,14 @@
     "run_min": 101.0
   },
   "clima": {
-    "temp_max": 8.0,
-    "temp_min": 6.0,
-    "chuva_pct": 82,
-    "vento_kmh": 16.9,
-    "temp_atual": 6.7,
+    "temp_max": 9.3,
+    "temp_min": 7.2,
+    "chuva_pct": 92,
+    "vento_kmh": 18.7,
+    "temp_atual": 8.8,
     "emoji": "🌧️"
   },
   "hrv_7dias": [
-    {
-      "date": "2026-12-11",
-      "value": 52.0
-    },
     {
       "date": "2026-12-12",
       "value": 49.0
@@ -169,6 +142,10 @@
     {
       "date": "2026-12-17",
       "value": 45.0
+    },
+    {
+      "date": "2026-12-18",
+      "value": null
     }
   ],
   "vo2max_hist": [
@@ -230,7 +207,7 @@
     },
     {
       "date": "2026-12-17",
-      "value": 47.5
+      "value": 47.3
     }
   ],
   "prs": [],
@@ -259,9 +236,22 @@
       "date": "2026-12-16",
       "sono": 6.1,
       "te": 2.2
+    },
+    {
+      "date": "2026-12-17",
+      "sono": 7.3,
+      "te": 3.0
     }
   ],
   "mes": {
+    "2026-12-17": {
+      "planejados": [
+        "🚴"
+      ],
+      "feitos": [
+        "🏃"
+      ]
+    },
     "2026-12-16": {
       "planejados": [
         "🏊",
@@ -371,12 +361,6 @@
       ],
       "feitos": []
     },
-    "2026-12-17": {
-      "planejados": [
-        "🚴"
-      ],
-      "feitos": []
-    },
     "2026-12-19": {
       "planejados": [
         "🏃"
@@ -421,20 +405,28 @@
     "fase": "BASE"
   },
   "insights": {
-    "frase": "HRV elevado exige execução controlada, não intensidade.",
-    "sec_readiness": "HRV de 45ms representa +16ms vs média 7d (29ms), acima do baseline 30–38ms — sinal de recuperação ativa, possivelmente parassimpático dominante pós-esforço. Sono de 7.3h com score 66 é subótimo: REM de apenas 0.4h indica recuperação neural deficiente, déficit de 0.7h vs alvo. Body Battery 47/100 com stress médio 23 sugere reserva funcional moderada, insuficiente para esforços de alta intensidade.",
-    "sec_treino_ontem": "Bike eBike 9km em 23min a 22.8km/h com FC 124bpm (TE 2.0) — carga aeróbica mínima, sem valor de treino significativo. Natação 1500m a 2:51/100m com SWOLF 12.9 e FC 123bpm (TE 2.2) — eficiência técnica razoável mas pace indica ritmo aeróbico leve, dentro do esperado para Z1-Z2. Volume total do dia foi baixo, sem acúmulo de fadiga aguda relevante.",
-    "sec_carga": "Z1 em 424 (dentro do target 259–659) e Z2 em 755 (dentro do target 475–876), mas CTL estimado de 1362 com status Garmin de Sobrecarga é sinal de alerta real. Z3+ em 183 representa ~12.5% da carga total — aceitável, mas num contexto de sobrecarga declarada exige monitoramento. Risco de lesão MODERADO com ATL 341 reforça necessidade de manter sessões em Z1-Z2 esta semana.",
-    "sec_hoje": "Treino planejado: Tempo Bike 1x20min (50min total) — ainda não executado. Dado o estado de recuperação moderado (BB 47, sono REM baixo, HRV acima da baseline por recuperação e não por supercompensação), executar com FC teto 145bpm em Z2 puro. Clima adverso (8°C, chuva 82%, vento 16.9km/h) reforça opção por treino indoor com controle preciso de intensidade.",
-    "sec_ajuste": "Manter 50min mas limitar bloco principal a 1x18min (reduzindo ligeiramente), FC teto 145bpm durante todo o treino, sem superar Z2. Potência alvo 150–175W (estimado para VO2max 47.5); aquecimento 10min Z1, bloco 18min Z2, volta fria 12min Z1.",
-    "sec_alertas": "REM de 0.4h é criticamente baixo — recuperação neural comprometida, evitar qualquer estímulo anaeróbico hoje. Status Garmin Sobrecarga ativo: volume semanal baixo (bike 9km, corrida 6.9km) sugere que o CTL elevado vem de semanas anteriores, monitorar sinais subjetivos de fadiga acumulada.",
-    "sec_nutricao": "Pré-treino: 350kcal ~60–90min antes (carboidrato + proteína moderada). Durante 50min de bike indoor: 300–400ml de água com eletrólitos (sem CHO necessário abaixo de 60min), pós-treino: 30g de proteína em até 30min após encerramento.",
-    "sec_amanha": "Amanhã sem sessão agendada — descanso total confirmado. Considerando sobrecarga ativa, sono REM deficiente e BB moderado, o dia de descanso é apropriado e deve ser mantido integralmente. Priorizar sono de 8h+ (deitar 22:30) para recuperação neural.",
-    "amanha_ajustado": [],
-    "status_readiness": "MODERADO",
-    "status_carga": "SOBRECARGA",
-    "acao_hoje": "REDUZIR 20%",
-    "analise_hoje": "Bike Tempo de 50min ainda não executado — executar indoor em Z2 controlado (FC ≤145bpm) dado clima adverso e estado de recuperação moderado. Redução leve do bloco principal protege contra acúmulo adicional em contexto de sobrecarga.",
-    "alerta": "REM 0.4h e status Sobrecarga ativos simultaneamente: evitar qualquer estímulo acima de Z2 hoje sob risco de comprometer recuperação e aumentar risco de lesão."
+    "frase": "Dados ausentes exigem cautela; deixe o corpo guiar.",
+    "sec_readiness": "HRV e RHR baseline indisponíveis, impedindo análise de tendência confiável. Body Battery em 22/100 indica recuperação muito baixa, agravada por sono registrado de 0h esta noite. Stress médio de 25 é moderado, mas o BB de 22 é o dado mais crítico disponível hoje.",
+    "sec_treino_ontem": "Long run de 5.4km em 38:57 a 7:11/km com FC média 140bpm e pico de 178bpm — FC máxima elevada sugere esforço anaeróbico pontual indesejado para uma corrida base. TE aeróbico 3.0 indica estímulo útil, mas o pico de 178bpm aponta para episódio acima de Z3. Cadência de 162spm está abaixo do ideal; alvo mínimo 170spm para eficiência mecânica.",
+    "sec_carga": "Dados de CTL/ATL e distribuição de zonas mensais indisponíveis, impossibilitando análise quantitativa de carga acumulada. Volume semanal atual — 1.5km natação, 9km bike, 12.4km corrida — é muito baixo para Semana 3 de Base Half Ironman. Risco de lesão classificado como MODERADO; com volume reduzido, isso sinaliza descanso insuficiente ou inconsistência de carga.",
+    "sec_hoje": "Nenhum treino agendado ou executado hoje — dia de descanso de fato. Com Body Battery em 22/100 e sono zerado registrado, o descanso é a decisão correta. Prioridade absoluta: recuperação ativa leve (mobilidade, caminhada ≤20min) e sono reparador esta noite.",
+    "sec_ajuste": "Manter descanso total hoje sem qualquer sessão estruturada. Caso opte por atividade, limitar a mobilidade ou caminhada ≤20min com FC abaixo de 100bpm.",
+    "sec_alertas": "Body Battery 22/100 com sono 0h registrado é combinação crítica antes de um Long Run de 95min amanhã. FC pico de 178bpm ontem indica potencial acúmulo de fadiga neuromuscular. Sem dados de HRV é impossível confirmar estado autonômico — monitore subjetivamente ao acordar amanhã.",
+    "sec_nutricao": "Hoje sem treino: foco em refeições completas com CHO de baixo IG ao longo do dia (~250-300g CHO total) e 1.6g proteína/kg para recuperação muscular. Hidratar 35ml/kg peso corporal; deitar às 22:30 priorizando 8h de sono como intervenção principal de recuperação.",
+    "sec_amanha": "Long Run Base de 95min em Z2 está planejado, mas Body Battery de 22 e sono deficiente comprometem a execução segura na duração completa. Reduzir para 70min mantendo Z2 estrito (FC 130-145bpm estimado); se ao acordar Body Battery < 30 ou sensação subjetiva ruim, reduzir para 50min ou substituir por caminhada rápida 40min.",
+    "amanha_ajustado": [
+      {
+        "esporte": "run",
+        "tipo": "Long Run Base",
+        "duracao_min": 70,
+        "zona": "Z2",
+        "motivo_ajuste": "Body Battery 22/100 e sono insuficiente registrado exigem redução de 95min para 70min; manter Z2 estrito com FC teto 145bpm para não comprometer recuperação semanal."
+      }
+    ],
+    "status_readiness": "CRÍTICO",
+    "status_carga": "SUAVE",
+    "acao_hoje": "DESCANSO",
+    "analise_hoje": "Dia sem treino executado — correto dado o Body Battery de 22/100. Recuperação é o treino de hoje.",
+    "alerta": "Body Battery 22/100 com sono zerado: Long Run de 95min amanhã representa risco real de overreaching — reavalie ao acordar antes de iniciar."
   }
 }

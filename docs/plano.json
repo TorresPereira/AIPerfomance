@@ -643,9 +643,9 @@
             {
               "esporte": "run",
               "tipo": "Long Run Base",
-              "duracao_min": 95,
+              "duracao_min": 70,
               "zona": "Z2",
-              "descricao": "Corrida longa — semana de pico, maior distância do ciclo, ritmo Z2 todo o tempo.",
+              "descricao": "Body Battery 22/100 e sono insuficiente registrado exigem redução de 95min para 70min; manter Z2 estrito com FC teto 145bpm para não comprometer recuperação semanal.",
               "longo": true,
               "estrutura": null,
               "fixo": false
