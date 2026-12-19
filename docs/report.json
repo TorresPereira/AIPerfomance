@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T07:01:21.211474Z",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T07:01:13.117719Z",
   "saude": {
     "hrv": null,
     "hrv_7d": null,
@@ -12,9 +12,9 @@
     "sono_deep": 0.0,
     "sono_rem": 0.0,
     "sono_awake": 0.0,
-    "body_battery": 22,
-    "stress_avg": 25,
-    "stress_rest": 55.45,
+    "body_battery": 0,
+    "stress_avg": 35,
+    "stress_rest": 13.51,
     "atl": null,
     "ctl": null,
     "tsb": null,
@@ -32,10 +32,10 @@
     "vo2max": null,
     "peso": null,
     "previsoes": {
-      "5K": 1400,
-      "10K": 3031,
-      "Meia": 6997,
-      "Maratona": 15501
+      "5K": 1401,
+      "10K": 3036,
+      "Meia": 7002,
+      "Maratona": 15514
     },
     "risco_lesao": "MODERADO",
     "risco_cor": "#FFB800",
@@ -57,29 +57,49 @@
   },
   "ontem": [
     {
-      "mod": "run",
-      "icone": "🏃",
-      "nome": "Erkrath Running",
-      "dist": "5.4km",
-      "dur": "38m57s",
-      "fc": 140.0,
-      "fc_max": 178.0,
-      "cal": 472.0,
-      "cad": 161.984375,
+      "mod": "swim",
+      "icone": "🏊",
+      "nome": "Pool Swim",
+      "dist": "1000m",
+      "dur": "27m49s",
+      "fc": 124.0,
+      "fc_max": 162.0,
+      "cal": 289.0,
+      "cad": null,
       "tss": null,
-      "np": 309.0,
-      "swolf": null,
-      "aerobic_te": 3.0,
-      "anaerobic_te": 0.30000001192092896,
-      "elev": 118.0,
-      "perf": "7:11/km",
+      "np": null,
+      "swolf": 12.199999809265137,
+      "aerobic_te": 2.0999999046325684,
+      "anaerobic_te": 0.699999988079071,
+      "elev": null,
+      "perf": "2:46/100m",
       "pl": "Pace",
-      "_dist_m": 5422.259765625,
-      "_dur_s": 2337.112060546875
+      "_dist_m": 1000.0,
+      "_dur_s": 1669.498046875
+    },
+    {
+      "mod": "bike",
+      "icone": "🚴",
+      "nome": "Indoor Cycling",
+      "dist": "—",
+      "dur": "40m12s",
+      "fc": 134.0,
+      "fc_max": 155.0,
+      "cal": 487.0,
+      "cad": null,
+      "tss": null,
+      "np": null,
+      "swolf": null,
+      "aerobic_te": 3.0999999046325684,
+      "anaerobic_te": 0.10000000149011612,
+      "elev": null,
+      "perf": "—",
+      "pl": "Velocidade",
+      "_dist_m": 0.0,
+      "_dur_s": 2412.633056640625
     }
   ],
-  "hoje": [],
-  "amanha": [
+  "hoje": [
     {
       "icone": "🏃",
       "nome": "Long Run Base",
@@ -91,16 +111,28 @@
       ]
     }
   ],
+  "amanha": [
+    {
+      "icone": "🚴",
+      "nome": "Long Ride Recuperação",
+      "tipo": "bike",
+      "dur": "70min",
+      "dist": "—",
+      "passos": [
+        "Pedalada longa de recuperação — semana 4 (redução de volume), ritmo muito leve."
+      ]
+    }
+  ],
   "hoje_feito": [],
   "semana": {
-    "swim_km": 1.5,
-    "swim_min": 42.9,
+    "swim_km": 2.5,
+    "swim_min": 70.7,
     "bike_km": 9.0,
-    "bike_min": 23.6,
+    "bike_min": 63.8,
     "run_km": 12.4,
     "run_min": 76.2,
     "total_tss": 0.0,
-    "n_treinos": 4
+    "n_treinos": 6
   },
   "semana_passada": {
     "swim_km": 0,
@@ -111,18 +143,14 @@
     "run_min": 101.0
   },
   "clima": {
-    "temp_max": 9.3,
-    "temp_min": 7.2,
-    "chuva_pct": 92,
-    "vento_kmh": 18.7,
-    "temp_atual": 8.8,
+    "temp_max": 8.8,
+    "temp_min": 6.8,
+    "chuva_pct": 100,
+    "vento_kmh": 26.3,
+    "temp_atual": 7.5,
     "emoji": "🌧️"
   },
   "hrv_7dias": [
-    {
-      "date": "2026-12-12",
-      "value": 49.0
-    },
     {
       "date": "2026-12-13",
       "value": 75.0
@@ -145,14 +173,14 @@
     },
     {
       "date": "2026-12-18",
+      "value": 51.0
+    },
+    {
+      "date": "2026-12-19",
       "value": null
     }
   ],
   "vo2max_hist": [
-    {
-      "date": "2026-12-03",
-      "value": 49.3
-    },
     {
       "date": "2026-12-04",
       "value": 49.3
@@ -208,15 +236,14 @@
     {
       "date": "2026-12-17",
       "value": 47.3
+    },
+    {
+      "date": "2026-12-18",
+      "value": 47.3
     }
   ],
   "prs": [],
   "sono_performance": [
-    {
-      "date": "2026-12-05",
-      "sono": 7.8,
-      "te": 3.3
-    },
     {
       "date": "2026-12-11",
       "sono": 5.2,
@@ -241,9 +268,21 @@
       "date": "2026-12-17",
       "sono": 7.3,
       "te": 3.0
+    },
+    {
+      "date": "2026-12-18",
+      "sono": 8.1,
+      "te": 3.1
     }
   ],
   "mes": {
+    "2026-12-18": {
+      "planejados": [],
+      "feitos": [
+        "🏊",
+        "🚴"
+      ]
+    },
     "2026-12-17": {
       "planejados": [
         "🚴"
@@ -405,28 +444,28 @@
     "fase": "BASE"
   },
   "insights": {
-    "frase": "Dados ausentes exigem cautela; deixe o corpo guiar.",
-    "sec_readiness": "HRV e RHR baseline indisponíveis, impedindo análise de tendência confiável. Body Battery em 22/100 indica recuperação muito baixa, agravada por sono registrado de 0h esta noite. Stress médio de 25 é moderado, mas o BB de 22 é o dado mais crítico disponível hoje.",
-    "sec_treino_ontem": "Long run de 5.4km em 38:57 a 7:11/km com FC média 140bpm e pico de 178bpm — FC máxima elevada sugere esforço anaeróbico pontual indesejado para uma corrida base. TE aeróbico 3.0 indica estímulo útil, mas o pico de 178bpm aponta para episódio acima de Z3. Cadência de 162spm está abaixo do ideal; alvo mínimo 170spm para eficiência mecânica.",
-    "sec_carga": "Dados de CTL/ATL e distribuição de zonas mensais indisponíveis, impossibilitando análise quantitativa de carga acumulada. Volume semanal atual — 1.5km natação, 9km bike, 12.4km corrida — é muito baixo para Semana 3 de Base Half Ironman. Risco de lesão classificado como MODERADO; com volume reduzido, isso sinaliza descanso insuficiente ou inconsistência de carga.",
-    "sec_hoje": "Nenhum treino agendado ou executado hoje — dia de descanso de fato. Com Body Battery em 22/100 e sono zerado registrado, o descanso é a decisão correta. Prioridade absoluta: recuperação ativa leve (mobilidade, caminhada ≤20min) e sono reparador esta noite.",
-    "sec_ajuste": "Manter descanso total hoje sem qualquer sessão estruturada. Caso opte por atividade, limitar a mobilidade ou caminhada ≤20min com FC abaixo de 100bpm.",
-    "sec_alertas": "Body Battery 22/100 com sono 0h registrado é combinação crítica antes de um Long Run de 95min amanhã. FC pico de 178bpm ontem indica potencial acúmulo de fadiga neuromuscular. Sem dados de HRV é impossível confirmar estado autonômico — monitore subjetivamente ao acordar amanhã.",
-    "sec_nutricao": "Hoje sem treino: foco em refeições completas com CHO de baixo IG ao longo do dia (~250-300g CHO total) e 1.6g proteína/kg para recuperação muscular. Hidratar 35ml/kg peso corporal; deitar às 22:30 priorizando 8h de sono como intervenção principal de recuperação.",
-    "sec_amanha": "Long Run Base de 95min em Z2 está planejado, mas Body Battery de 22 e sono deficiente comprometem a execução segura na duração completa. Reduzir para 70min mantendo Z2 estrito (FC 130-145bpm estimado); se ao acordar Body Battery < 30 ou sensação subjetiva ruim, reduzir para 50min ou substituir por caminhada rápida 40min.",
+    "frase": "Consistência na base constrói o motor aeróbico.",
+    "sec_readiness": "Dados de HRV e sono ausentes impossibilitam avaliação precisa de recuperação autonômica. RHR de 69bpm sem baseline de referência impede interpretação de tendência. Body Battery em 0/100 com stress médio de 35 é sinal de alerta — sistema provavelmente não sincronizado ou atleta acordou com recursos energéticos muito baixos.",
+    "sec_treino_ontem": "Natação: 1000m em 27:49 a 2:46/100m com FC média 124bpm — pace conservador, SWOLF 12.2 indica eficiência técnica aceitável para Z1/Z2, TE aeróbico 2.1 confirma estímulo leve. Bike indoor: 40min com FC média 134bpm e pico 155bpm, TE 3.1 sugere sessão bem posicionada em Z2. Combinação swim+bike ontem representa dupla moderada — acúmulo relevante para hoje.",
+    "sec_carga": "Dados de CTL/ATL e distribuição por zonas ausentes impedem análise quantitativa de carga. Volume semanal atual (natação 2.5km, bike 9km, corrida 12.4km) está abaixo do típico para Semana 3 de Base em Half Ironman. Risco de lesão MODERADO registrado — monitorar sinais de sobrecarga mesmo com volumes baixos.",
+    "sec_hoje": "Long Run Base de 70min planejado, ainda não executado. Executar em Z1 estrito: FC entre 130–145bpm, pace confortável com respiração nasal possível. Clima adverso (8.8°C, chuva 100%, vento 26.3km/h) exige atenção ao aquecimento, camadas técnicas e ajuste de pace para manter zonas corretas.",
+    "sec_ajuste": "Manter 70min de corrida em Z1 com FC teto 145bpm. Se FC ultrapassar 148bpm por 3min consecutivos, reduzir pace imediatamente — não forçar ritmo contra vento.",
+    "sec_alertas": "Clima com 100% de chuva e vento de 26km/h a 8.8°C aumenta risco de hipotermia e queda de desempenho neuromuscular — vestuário impermeável obrigatório. Body Battery 0/100 pode indicar falha de leitura ou recuperação real muito baixa após dupla de ontem.",
+    "sec_nutricao": "Pré-treino: 350kcal ~45min antes (carboidrato de baixo IG + proteína leve). Pós-treino: 30g de proteína em até 30min após a corrida para reparação muscular — hidratação mínima de 500ml durante os 70min mesmo em frio.",
+    "sec_amanha": "Long Ride Recuperação de 70min em Z1 está adequado considerando o acúmulo swim+bike de ontem e a corrida de hoje. Manter sessão como planejada com FC teto 130bpm e cadência >85rpm — foco exclusivo em recuperação ativa, sem picos.",
     "amanha_ajustado": [
       {
-        "esporte": "run",
-        "tipo": "Long Run Base",
+        "esporte": "bike",
+        "tipo": "Long Ride Recuperação",
         "duracao_min": 70,
-        "zona": "Z2",
-        "motivo_ajuste": "Body Battery 22/100 e sono insuficiente registrado exigem redução de 95min para 70min; manter Z2 estrito com FC teto 145bpm para não comprometer recuperação semanal."
+        "zona": "Z1",
+        "motivo_ajuste": null
       }
     ],
-    "status_readiness": "CRÍTICO",
+    "status_readiness": "BAIXO",
     "status_carga": "SUAVE",
-    "acao_hoje": "DESCANSO",
-    "analise_hoje": "Dia sem treino executado — correto dado o Body Battery de 22/100. Recuperação é o treino de hoje.",
-    "alerta": "Body Battery 22/100 com sono zerado: Long Run de 95min amanhã representa risco real de overreaching — reavalie ao acordar antes de iniciar."
+    "acao_hoje": "MANTER",
+    "analise_hoje": "Long Run Base de 70min em Z1 é sessão adequada para Semana 3 de Base — executar com FC controlada até 145bpm apesar do clima adverso. Priorizar consistência de zona sobre pace absoluto.",
+    "alerta": "Body Battery 0/100 combinado com ausência de dados de sono exige monitoramento durante a corrida — interromper se surgirem sinais de fadiga desproporcional ou tontura."
   }
 }
