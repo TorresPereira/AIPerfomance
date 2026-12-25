@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T07:00:58.415504Z",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T09:45:45.443413Z",
   "saude": {
-    "hrv": 49,
-    "hrv_7d": 33,
+    "hrv": 50,
+    "hrv_7d": 32,
     "hrv_status": "balanced",
     "hrv_baseline_low": 29,
     "hrv_baseline_high": 37,
-    "rhr": 61,
+    "rhr": 67,
     "rhr_baseline": null,
-    "sono_h": 6.2,
-    "sono_score": 75,
-    "sono_deep": 1.3,
-    "sono_rem": 0.9,
-    "sono_awake": 1.0,
-    "body_battery": 54,
-    "stress_avg": 18,
-    "stress_rest": 96.62,
+    "sono_h": 5.8,
+    "sono_score": 55,
+    "sono_deep": 1.1,
+    "sono_rem": 0.2,
+    "sono_awake": 43.0,
+    "body_battery": 34,
+    "stress_avg": 30,
+    "stress_rest": 32.49,
     "atl": 307.0,
     "ctl": 1228.0,
     "tsb": null,
@@ -34,10 +34,10 @@
     "vo2max": 47.2,
     "peso": null,
     "previsoes": {
-      "5K": 1413,
-      "10K": 3065,
-      "Meia": 7045,
-      "Maratona": 15620
+      "5K": 1415,
+      "10K": 3070,
+      "Meia": 7052,
+      "Maratona": 15638
     },
     "risco_lesao": "MODERADO",
     "risco_cor": "#FFB800",
@@ -55,11 +55,22 @@
     },
     "sono_alvo_h": 8.0,
     "sono_deita": "22:30",
-    "sono_deficit_h": 1.8
+    "sono_deficit_h": 2.2
   },
   "ontem": [],
   "hoje": [],
-  "amanha": [],
+  "amanha": [
+    {
+      "icone": "🏃",
+      "nome": "Long Run Recuperação",
+      "tipo": "run",
+      "dur": "55min",
+      "dist": "—",
+      "passos": [
+        "Corrida longa reduzida — semana 4 de recuperação, ritmo fácil e confortável."
+      ]
+    }
+  ],
   "hoje_feito": [],
   "semana": {
     "swim_km": 0,
@@ -80,18 +91,14 @@
     "run_min": 130.8
   },
   "clima": {
-    "temp_max": 10.5,
-    "temp_min": 8.9,
+    "temp_max": 12.1,
+    "temp_min": 9.4,
     "chuva_pct": 100,
-    "vento_kmh": 23.0,
-    "temp_atual": 10.2,
+    "vento_kmh": 13.0,
+    "temp_atual": 11.2,
     "emoji": "🌧️"
   },
   "hrv_7dias": [
-    {
-      "date": "2026-12-18",
-      "value": 51.0
-    },
     {
       "date": "2026-12-19",
       "value": 45.0
@@ -115,13 +122,13 @@
     {
       "date": "2026-12-24",
       "value": 49.0
+    },
+    {
+      "date": "2026-12-25",
+      "value": 50.0
     }
   ],
   "vo2max_hist": [
-    {
-      "date": "2026-12-10",
-      "value": 49.0
-    },
     {
       "date": "2026-12-11",
       "value": 48.0
@@ -177,15 +184,14 @@
     {
       "date": "2026-12-24",
       "value": 47.2
+    },
+    {
+      "date": "2026-12-25",
+      "value": 47.2
     }
   ],
   "prs": [],
   "sono_performance": [
-    {
-      "date": "2026-12-11",
-      "sono": 5.2,
-      "te": 4.2
-    },
     {
       "date": "2026-12-13",
       "sono": 7.5,
@@ -395,20 +401,28 @@
     "fase": "BASE"
   },
   "insights": {
-    "frase": "Recuperação ativa: o descanso também é treino.",
-    "sec_readiness": "HRV de 49ms representa +16ms acima da média 7d (33ms) e está acima do baseline (29–37ms), indicando recuperação fisiológica sólida. RHR de 61bpm sem baseline comparativo, mas valor isolado aceitável. Sono de 6.2h com déficit de 1.8h e REM baixo (0.9h) comprometem parcialmente a qualidade regenerativa; Body Battery de 54/100 é moderado, mas stress médio de 18 é favorável.",
+    "frase": "Natal é descanso ativo — recarregue para atacar amanhã.",
+    "sec_readiness": "HRV de 50ms representa alta positiva de +18ms vs média 7d (32ms), superando o baseline de 29–37ms — sinal de recuperação real em curso. Sono de 5.8h com score 55 é insuficiente: deep sleep de apenas 1.1h e REM crítico de 0.2h indicam recuperação neural comprometida. Body Battery em 34/100 reflete o déficit acumulado de 2.2h de sono — capacidade de esforço limitada apesar do HRV favorável.",
     "sec_treino_ontem": null,
-    "sec_carga": "Z1 em 607 ultrapassa o teto do target (655), sinalizando volume aeróbico leve no limite. Z2 em 477 está dentro do target (479–880), porém no piso, indicando baixa densidade de estímulo aeróbico de qualidade. Z3+ em 143 é controlado, mas com volume semanal residual (apenas 4.4km de corrida), a carga mensal de 1228 concentrada no CTL sugere acúmulo histórico — risco de lesão MODERADO deve ser monitorado.",
-    "sec_hoje": "Nenhum treino agendado para hoje — dia de descanso completo dentro da Semana 4 de BASE. Com HRV elevado e stress baixo, o descanso é estratégico e não forçado. Aproveite para consolidar a adaptação fisiológica sem nenhuma sessão estruturada.",
-    "sec_ajuste": "Manter descanso total hoje. Nenhuma atividade estruturada recomendada — máximo caminhada leve <20min se necessário.",
-    "sec_alertas": "Déficit de sono acumulado (1.8h) com REM baixo (0.9h) é o principal vetor de risco: priorize deitar às 22:30 para atingir meta de 8h. Clima adverso (chuva 100%, 10.5°C, vento 23km/h) reforça a decisão de descanso.",
-    "sec_nutricao": "Sem treino hoje, foque em alimentação normocalórica com adequado aporte proteico (mínimo 1.6g/kg) para suporte à recuperação muscular. Hidratação basal de 35ml/kg ao longo do dia; sem necessidade de protocolo pré/pós treino.",
-    "sec_amanha": "Nenhuma sessão planejada para amanhã (25/12) — dia de descanso confirmado pelo plano. Manter conforme programado; o estado atual (HRV elevado, carga controlada) não demanda nenhuma alteração.",
-    "amanha_ajustado": [],
-    "status_readiness": "BOM",
+    "sec_carga": "Z1 em 607 unidades está no teto superior do target (255–655), Z2 em 477 dentro do range (479–880) mas na borda inferior — distribuição aceitável para semana 4 de BASE. Z3+ em 143 representa 11.6% da carga total, tolerável mas deve ser monitorado. ATL estimado em 307 com volume semanal de apenas 4.4km de corrida e zeros em natação e bike sugere inconsistência nos dados de CTL — risco de lesão MODERADO deve ser levado a sério dado o desequilíbrio de modalidades.",
+    "sec_hoje": "Nenhum treino agendado para hoje (25/12) e nenhuma execução registrada — dia de descanso completo planejado. Com clima de 12°C e 100% de chuva, a decisão é tecnicamente correta. Prioridade absoluta: maximizar recuperação passiva para elevar Body Battery acima de 50 antes de amanhã.",
+    "sec_ajuste": "Hoje: descanso total. Nenhuma atividade física recomendada — preservar energia para o Long Run de amanhã.",
+    "sec_alertas": "REM de apenas 0.2h é criticamente baixo — comprometimento da consolidação neuromuscular e resposta hormonal ao treino. Deitar às 22:30 com meta de 8h é mandatório hoje para viabilizar o Long Run amanhã com qualidade.",
+    "sec_nutricao": "Sem treino hoje: foco em alimentação anti-inflamatória normocalórica (CHO moderado ~3g/kg), hidratação basal mínima de 35ml/kg e 30g de proteína distribuída nas refeições para suporte à recuperação muscular.",
+    "sec_amanha": "Long Run Recuperação de 55min em Z2 é adequado ao estado de recuperação — HRV elevado favorece execução aeróbica. Manter sessão como planejada condicionada a sono >7h esta noite; FC teto 148bpm (Z2 real), ritmo controlado sem desvios anaeróbicos.",
+    "amanha_ajustado": [
+      {
+        "esporte": "run",
+        "tipo": "Long Run Recuperação",
+        "duracao_min": 55,
+        "zona": "Z2",
+        "motivo_ajuste": null
+      }
+    ],
+    "status_readiness": "MODERADO",
     "status_carga": "SUAVE",
     "acao_hoje": "DESCANSO",
-    "analise_hoje": "Dia de descanso planejado e fisiologicamente alinhado com o pico de HRV semanal. Nenhuma intervenção necessária.",
-    "alerta": "Déficit de sono de 1.8h com REM baixo — prioridade máxima: deitar às 22:30 e atingir 8h esta noite."
+    "analise_hoje": "Dia sem treino em data festiva com clima adverso — decisão correta e alinhada à recuperação necessária. Body Battery de 34 e sono deficitário reforçam que qualquer estímulo hoje seria contraprodutivo.",
+    "alerta": "REM de 0.2h esta noite compromete recuperação neural — sono de qualidade hoje é o treino mais importante antes do Long Run de amanhã."
   }
 }
