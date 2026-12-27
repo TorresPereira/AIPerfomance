@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T07:01:56.597742Z",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T07:01:23.110586Z",
   "saude": {
     "hrv": null,
     "hrv_7d": null,
     "hrv_status": null,
-    "rhr": 67,
+    "rhr": 64,
     "rhr_baseline": null,
     "sono_h": 0.0,
     "sono_score": null,
     "sono_deep": 0.0,
     "sono_rem": 0.0,
     "sono_awake": 0.0,
-    "body_battery": 13,
-    "stress_avg": 34,
-    "stress_rest": 6.3,
+    "body_battery": 39,
+    "stress_avg": 23,
+    "stress_rest": 71.47,
     "atl": null,
     "ctl": null,
     "tsb": null,
@@ -32,10 +32,10 @@
     "vo2max": null,
     "peso": null,
     "previsoes": {
-      "5K": 1420,
-      "10K": 3082,
-      "Meia": 7071,
-      "Maratona": 15685
+      "5K": 1421,
+      "10K": 3088,
+      "Meia": 7085,
+      "Maratona": 15726
     },
     "risco_lesao": "MODERADO",
     "risco_cor": "#FFB800",
@@ -55,19 +55,30 @@
     "sono_deita": "22:30",
     "sono_deficit_h": null
   },
-  "ontem": [],
-  "hoje": [
+  "ontem": [
     {
+      "mod": "run",
       "icone": "🏃",
-      "nome": "Long Run Recuperação",
-      "tipo": "run",
-      "dur": "55min",
-      "dist": "—",
-      "passos": [
-        "Corrida longa reduzida — semana 4 de recuperação, ritmo fácil e confortável."
-      ]
+      "nome": "Erkrath Running",
+      "dist": "7.8km",
+      "dur": "53m22s",
+      "fc": 132.0,
+      "fc_max": 162.0,
+      "cal": 635.0,
+      "cad": 163.015625,
+      "tss": null,
+      "np": 314.0,
+      "swolf": null,
+      "aerobic_te": 3.0999999046325684,
+      "anaerobic_te": 0.699999988079071,
+      "elev": 105.0,
+      "perf": "6:48/km",
+      "pl": "Pace",
+      "_dist_m": 7849.990234375,
+      "_dur_s": 3202.8779296875
     }
   ],
+  "hoje": [],
   "amanha": [],
   "hoje_feito": [],
   "semana": {
@@ -75,10 +86,10 @@
     "swim_min": 0,
     "bike_km": 0,
     "bike_min": 0,
-    "run_km": 4.4,
-    "run_min": 31.1,
+    "run_km": 12.2,
+    "run_min": 84.4,
     "total_tss": 0.0,
-    "n_treinos": 1
+    "n_treinos": 2
   },
   "semana_passada": {
     "swim_km": 2.5,
@@ -89,18 +100,14 @@
     "run_min": 130.8
   },
   "clima": {
-    "temp_max": 11.1,
-    "temp_min": 8.9,
-    "chuva_pct": 26,
-    "vento_kmh": 20.9,
-    "temp_atual": 10.7,
+    "temp_max": 8.5,
+    "temp_min": 5.3,
+    "chuva_pct": 96,
+    "vento_kmh": 22.0,
+    "temp_atual": 5.6,
     "emoji": "🌧️"
   },
   "hrv_7dias": [
-    {
-      "date": "2026-12-20",
-      "value": 70.0
-    },
     {
       "date": "2026-12-21",
       "value": 48.0
@@ -123,14 +130,14 @@
     },
     {
       "date": "2026-12-26",
+      "value": 45.0
+    },
+    {
+      "date": "2026-12-27",
       "value": null
     }
   ],
   "vo2max_hist": [
-    {
-      "date": "2026-12-11",
-      "value": 48.0
-    },
     {
       "date": "2026-12-12",
       "value": 48.0
@@ -186,15 +193,14 @@
     {
       "date": "2026-12-25",
       "value": 47.2
+    },
+    {
+      "date": "2026-12-26",
+      "value": 47.0
     }
   ],
   "prs": [],
   "sono_performance": [
-    {
-      "date": "2026-12-13",
-      "sono": 7.5,
-      "te": 3.4
-    },
     {
       "date": "2026-12-15",
       "sono": 8.0,
@@ -224,9 +230,22 @@
       "date": "2026-12-21",
       "sono": 8.3,
       "te": 2.5
+    },
+    {
+      "date": "2026-12-26",
+      "sono": 8.7,
+      "te": 3.1
     }
   ],
   "mes": {
+    "2026-12-26": {
+      "planejados": [
+        "🏃"
+      ],
+      "feitos": [
+        "🏃"
+      ]
+    },
     "2026-12-21": {
       "planejados": [
         "🏃"
@@ -386,33 +405,24 @@
         "🏊"
       ],
       "feitos": []
-    },
-    "2026-12-26": {
-      "planejados": [
-        "🏃"
-      ],
-      "feitos": []
     }
   },
-  "plano_meta": {
-    "semana": 4,
-    "fase": "BASE"
-  },
+  "plano_meta": {},
   "insights": {
-    "frase": "Descanso ativo é treino; respeite o processo de recuperação.",
-    "sec_readiness": "Dados de HRV e sono ausentes impossibilitam avaliação precisa da prontidão neuromuscular. RHR de 67 bpm sem baseline de comparação e Body Battery em 13/100 indicam estado de recuperação muito baixo. Sono registrado como 0h é dado inválido ou ausente — prioridade máxima para dormir 8h esta noite.",
-    "sec_treino_ontem": null,
-    "sec_carga": "Volume semanal mínimo: apenas 4,4km de corrida registrados, natação e bike zerados. Dados de CTL/ATL e distribuição por zonas ausentes impedem análise quantitativa de carga. Risco de lesão classificado como MODERADO apesar do baixo volume — sinal de alerta que pode refletir histórico ou desequilíbrio não capturado.",
-    "sec_hoje": "Long Run de Recuperação de 55min ainda não executado. Com Body Battery em 13/100, a sessão deve ser realizada em Z1 puro, FC máxima 130bpm, ritmo conversacional. Clima frio (8,9–11,1°C, vento 20,9km/h) exige aquecimento de 10min caminhando e roupas de camadas.",
-    "sec_ajuste": "Manter 55min mas limitar FC a 130bpm em Z1 estrito; reduzir para 35min se FC não estabilizar abaixo do teto nos primeiros 15min.",
-    "sec_alertas": "Body Battery em 13/100 é estado crítico de energia — não exceder Z1 sob nenhuma circunstância. Ausência de dados de sono e HRV reduz confiabilidade da prescrição; monitore percepção subjetiva de esforço (PSE ≤ 3/10) como métrica primária.",
-    "sec_nutricao": "Pré-treino leve: 350kcal com carboidratos de baixo índice glicêmico 60min antes. Pós-treino: 30g de proteína em até 30min; hidratação de 400–600ml durante os 55min dado o frio e o vento.",
-    "sec_amanha": "Nenhuma sessão de treino planejada para amanhã — mantém descanso ou atividade fixa conforme plano. Use o dia para maximizar recuperação: sono ≥8h, nutrição adequada e mobilidade leve.",
+    "frase": "Descanso ativo é treino: recupere com inteligência hoje.",
+    "sec_readiness": "Body Battery em 39/100 com stress médio de 23 indica recuperação parcial insuficiente. Sono registrado em 0h é dado ausente ou falha de captura — verificar dispositivo. RHR de 64bpm sem baseline definida impede análise de tendência; HRV indisponível limita avaliação objetiva do estado autonômico.",
+    "sec_treino_ontem": "Run de 7.8km em 53:22 a 6:48/km com FC média 132bpm e pico de 162bpm — TE aeróbico 3.1 indica carga moderada-alta para a sessão. Cadência de 163spm está abaixo do ideal (170-180spm), sugerindo passada longa com potencial sobrecarga musculoesquelética. Potência média de 314W para o pace executado merece atenção na relação esforço-rendimento.",
+    "sec_carga": "Dados de carga mensal e CTL/ATL indisponíveis impedem análise de polarização Z1/Z2/Z3. Volume semanal registrado apenas com 12.2km de corrida — natação e bike zerados. Risco de lesão classificado como MODERADO pelo Garmin; com dados fragmentados, decisão conservadora é a mais segura.",
+    "sec_hoje": "Nenhum treino agendado para hoje — dia de descanso ou recuperação ativa. Com Body Battery em 39 e sono não confirmado, manter repouso é a decisão tecnicamente correta. Se optar por movimento, caminhada leve de 20-30min em Z1 (FC < 120bpm) é o teto aceitável.",
+    "sec_ajuste": "Manter descanso completo ou no máximo caminhada 25min, FC teto 118bpm, sem componente anaeróbico. Nenhuma sessão estruturada justificada hoje.",
+    "sec_alertas": "Risco moderado de lesão com cadência baixa (163spm) identificada ontem — monitorar na próxima corrida. Dados de HRV, sono e carga mensal ausentes comprometem tomada de decisão; revisar sincronização do Garmin 965.",
+    "sec_nutricao": "Sem treino hoje: foco em alimentação normocalórica com adequação de carboidratos (~3-4g/kg) para reposição de glicogênio pós-corrida de ontem. Garantir 30g de proteína de alto valor biológico em até 2h após acordar e hidratação mínima de 35ml/kg ao longo do dia; dormir às 22:30 com alvo de 8h.",
+    "sec_amanha": null,
     "amanha_ajustado": [],
-    "status_readiness": "CRÍTICO",
+    "status_readiness": "BAIXO",
     "status_carga": "SUAVE",
-    "acao_hoje": "REDUZIR 40%",
-    "analise_hoje": "Long Run de recuperação ainda não executado; Body Battery em 13/100 justifica redução para 35min em Z1 puro com FC teto de 130bpm. Priorizar qualidade do esforço e não comprometer a recuperação noturna.",
-    "alerta": "Body Battery em 13/100 — risco real de aprofundar fadiga; interromper a sessão imediatamente se FC não estabilizar ou PSE ultrapassar 4/10."
+    "acao_hoje": "DESCANSO",
+    "analise_hoje": "Nenhum treino registrado hoje — dia de descanso adequado ao estado de recuperação parcial evidenciado pelo Body Battery de 39/100. Decisão correta dado o contexto de dados limitados e risco moderado de lesão ativo.",
+    "alerta": "Dados críticos ausentes (HRV, sono, CTL/ATL) — verificar sincronização do Garmin 965 imediatamente para não comprometer decisões de carga nos próximos dias."
   }
 }
