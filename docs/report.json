@@ -1,41 +1,43 @@
 {
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T07:01:23.110586Z",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T07:01:23.306127Z",
   "saude": {
-    "hrv": null,
-    "hrv_7d": null,
-    "hrv_status": null,
-    "rhr": 64,
+    "hrv": 48,
+    "hrv_7d": 30,
+    "hrv_status": "balanced",
+    "hrv_baseline_low": 30,
+    "hrv_baseline_high": 37,
+    "rhr": 67,
     "rhr_baseline": null,
-    "sono_h": 0.0,
-    "sono_score": null,
-    "sono_deep": 0.0,
-    "sono_rem": 0.0,
-    "sono_awake": 0.0,
-    "body_battery": 39,
-    "stress_avg": 23,
-    "stress_rest": 71.47,
-    "atl": null,
-    "ctl": null,
+    "sono_h": 8.3,
+    "sono_score": 42,
+    "sono_deep": 0.7,
+    "sono_rem": 0.5,
+    "sono_awake": 75.0,
+    "body_battery": 31,
+    "stress_avg": 37,
+    "stress_rest": 36.03,
+    "atl": 315.0,
+    "ctl": 1260.0,
     "tsb": null,
     "acwr": null,
     "load_3d": null,
-    "load_aerobic_low": null,
-    "load_aerobic_high": null,
-    "load_anaerobic": null,
-    "load_total_month": null,
-    "load_target_low": null,
-    "load_target_high": null,
-    "training_status": null,
-    "fitness_trend": null,
+    "load_aerobic_low": 685.0,
+    "load_aerobic_high": 468.0,
+    "load_anaerobic": 107.0,
+    "load_total_month": 1260.0,
+    "load_target_low": "253–654",
+    "load_target_high": "480–881",
+    "training_status": "Produtivo",
+    "fitness_trend": "Melhorando",
     "training_readiness": null,
-    "vo2max": null,
+    "vo2max": 47.0,
     "peso": null,
     "previsoes": {
-      "5K": 1421,
-      "10K": 3088,
-      "Meia": 7085,
-      "Maratona": 15726
+      "5K": 1427,
+      "10K": 3102,
+      "Meia": 7106,
+      "Maratona": 15779
     },
     "risco_lesao": "MODERADO",
     "risco_cor": "#FFB800",
@@ -53,29 +55,29 @@
     },
     "sono_alvo_h": 8.0,
     "sono_deita": "22:30",
-    "sono_deficit_h": null
+    "sono_deficit_h": -0.3
   },
   "ontem": [
     {
-      "mod": "run",
-      "icone": "🏃",
-      "nome": "Erkrath Running",
-      "dist": "7.8km",
-      "dur": "53m22s",
-      "fc": 132.0,
-      "fc_max": 162.0,
-      "cal": 635.0,
-      "cad": 163.015625,
-      "tss": null,
-      "np": 314.0,
+      "mod": "bike",
+      "icone": "🚴",
+      "nome": "Erkrath Cycling",
+      "dist": "17.9km",
+      "dur": "40m13s",
+      "fc": 146.0,
+      "fc_max": 181.0,
+      "cal": 454.0,
+      "cad": 76.0,
+      "tss": 45.0,
+      "np": 163.0,
       "swolf": null,
-      "aerobic_te": 3.0999999046325684,
-      "anaerobic_te": 0.699999988079071,
-      "elev": 105.0,
-      "perf": "6:48/km",
-      "pl": "Pace",
-      "_dist_m": 7849.990234375,
-      "_dur_s": 3202.8779296875
+      "aerobic_te": 3.200000047683716,
+      "anaerobic_te": 1.600000023841858,
+      "elev": 174.0,
+      "perf": "26.7km/h",
+      "pl": "Velocidade",
+      "_dist_m": 17892.560546875,
+      "_dur_s": 2413.59912109375
     }
   ],
   "hoje": [],
@@ -86,32 +88,28 @@
     "swim_min": 0,
     "bike_km": 0,
     "bike_min": 0,
-    "run_km": 12.2,
-    "run_min": 84.4,
-    "total_tss": 0.0,
-    "n_treinos": 2
+    "run_km": 0,
+    "run_min": 0,
+    "total_tss": 0,
+    "n_treinos": 0
   },
   "semana_passada": {
-    "swim_km": 2.5,
-    "swim_min": 70.7,
-    "bike_km": 9.0,
-    "bike_min": 63.8,
-    "run_km": 20.5,
-    "run_min": 130.8
+    "swim_km": 0,
+    "swim_min": 0,
+    "bike_km": 17.9,
+    "bike_min": 40.2,
+    "run_km": 12.2,
+    "run_min": 84.4
   },
   "clima": {
-    "temp_max": 8.5,
-    "temp_min": 5.3,
-    "chuva_pct": 96,
-    "vento_kmh": 22.0,
-    "temp_atual": 5.6,
+    "temp_max": 10.0,
+    "temp_min": 7.3,
+    "chuva_pct": 100,
+    "vento_kmh": 20.2,
+    "temp_atual": 10.0,
     "emoji": "🌧️"
   },
   "hrv_7dias": [
-    {
-      "date": "2026-12-21",
-      "value": 48.0
-    },
     {
       "date": "2026-12-22",
       "value": 47.0
@@ -134,18 +132,14 @@
     },
     {
       "date": "2026-12-27",
-      "value": null
+      "value": 52.0
+    },
+    {
+      "date": "2026-12-28",
+      "value": 48.0
     }
   ],
   "vo2max_hist": [
-    {
-      "date": "2026-12-12",
-      "value": 48.0
-    },
-    {
-      "date": "2026-12-13",
-      "value": 47.6
-    },
     {
       "date": "2026-12-14",
       "value": 47.6
@@ -197,6 +191,14 @@
     {
       "date": "2026-12-26",
       "value": 47.0
+    },
+    {
+      "date": "2026-12-27",
+      "value": 47.0
+    },
+    {
+      "date": "2026-12-28",
+      "value": 47.0
     }
   ],
   "prs": [],
@@ -235,9 +237,20 @@
       "date": "2026-12-26",
       "sono": 8.7,
       "te": 3.1
+    },
+    {
+      "date": "2026-12-27",
+      "sono": 5.3,
+      "te": 3.2
     }
   ],
   "mes": {
+    "2026-12-27": {
+      "planejados": [],
+      "feitos": [
+        "🚴"
+      ]
+    },
     "2026-12-26": {
       "planejados": [
         "🏃"
@@ -409,20 +422,20 @@
   },
   "plano_meta": {},
   "insights": {
-    "frase": "Descanso ativo é treino: recupere com inteligência hoje.",
-    "sec_readiness": "Body Battery em 39/100 com stress médio de 23 indica recuperação parcial insuficiente. Sono registrado em 0h é dado ausente ou falha de captura — verificar dispositivo. RHR de 64bpm sem baseline definida impede análise de tendência; HRV indisponível limita avaliação objetiva do estado autonômico.",
-    "sec_treino_ontem": "Run de 7.8km em 53:22 a 6:48/km com FC média 132bpm e pico de 162bpm — TE aeróbico 3.1 indica carga moderada-alta para a sessão. Cadência de 163spm está abaixo do ideal (170-180spm), sugerindo passada longa com potencial sobrecarga musculoesquelética. Potência média de 314W para o pace executado merece atenção na relação esforço-rendimento.",
-    "sec_carga": "Dados de carga mensal e CTL/ATL indisponíveis impedem análise de polarização Z1/Z2/Z3. Volume semanal registrado apenas com 12.2km de corrida — natação e bike zerados. Risco de lesão classificado como MODERADO pelo Garmin; com dados fragmentados, decisão conservadora é a mais segura.",
-    "sec_hoje": "Nenhum treino agendado para hoje — dia de descanso ou recuperação ativa. Com Body Battery em 39 e sono não confirmado, manter repouso é a decisão tecnicamente correta. Se optar por movimento, caminhada leve de 20-30min em Z1 (FC < 120bpm) é o teto aceitável.",
-    "sec_ajuste": "Manter descanso completo ou no máximo caminhada 25min, FC teto 118bpm, sem componente anaeróbico. Nenhuma sessão estruturada justificada hoje.",
-    "sec_alertas": "Risco moderado de lesão com cadência baixa (163spm) identificada ontem — monitorar na próxima corrida. Dados de HRV, sono e carga mensal ausentes comprometem tomada de decisão; revisar sincronização do Garmin 965.",
-    "sec_nutricao": "Sem treino hoje: foco em alimentação normocalórica com adequação de carboidratos (~3-4g/kg) para reposição de glicogênio pós-corrida de ontem. Garantir 30g de proteína de alto valor biológico em até 2h após acordar e hidratação mínima de 35ml/kg ao longo do dia; dormir às 22:30 com alvo de 8h.",
+    "frase": "Recuperação ativa: o descanso também é treino.",
+    "sec_readiness": "HRV 48ms representa +18ms acima da média 7d (30ms), sinal positivo de recuperação aguda, mas ainda abaixo do baseline superior (37ms). Sono de 8.3h no volume, porém score 42 é baixo com apenas 0.7h deep e 0.5h REM — arquitetura do sono comprometida. Body Battery 31/100 indica reserva energética reduzida apesar do HRV elevado; prioridade é recuperação real.",
+    "sec_treino_ontem": "Bike Erkrath de 40min com FC média 146bpm e pico de 181bpm — FC máxima elevada sugere esforço anaeróbico pontual em percurso provavelmente com subidas. Potência média 163W com TSS 45 é carga moderada-baixa, TE aeróbico 3.2 indica estímulo útil. Cadência 76rpm está abaixo do ideal (85-90rpm), reduzindo eficiência neuromuscular.",
+    "sec_carga": "Z1 mensal em 685 ultrapassa o teto do target (654), indicando ligeiro excesso de volume leve; Z2 em 468 está dentro do range (480-881) mas próximo do piso. CTL estimado de 1260 com ATL 315 aponta acúmulo de carga relevante e risco de lesão classificado como MODERADO — atenção ao incremento. Volume semanal zerado hoje sugere janela de recuperação ativa.",
+    "sec_hoje": "Nenhum treino agendado ou executado hoje — dia de descanso completo. Dado o Body Battery de 31/100 e qualidade de sono ruim (deep+REM totalizando apenas 1.2h), o descanso é a decisão correta. Nenhuma sessão recomendada; foco em recuperação passiva e qualidade do próximo sono.",
+    "sec_ajuste": "Manter descanso total hoje. Nenhuma carga adicional justificada com Body Battery 31 e arquitetura de sono comprometida.",
+    "sec_alertas": "Qualidade do sono crítica: deep 0.7h e REM 0.5h totalizam apenas 1.2h de sono restaurador em 8.3h totais — eficiência estrutural muito baixa. Body Battery 31 não reflete o HRV positivo, indicando que a recuperação ainda é incompleta. Cadência no bike (76rpm) deve ser corrigida nas próximas sessões para 85-90rpm.",
+    "sec_nutricao": "Sem treino hoje: foco em alimentação normocalórica com ênfase em micronutrientes e hidratação de 35-40ml/kg. Pós-sono: 30g proteína no café da manhã para suporte à recuperação muscular; evitar deficit calórico que comprometa regeneração.",
     "sec_amanha": null,
     "amanha_ajustado": [],
-    "status_readiness": "BAIXO",
-    "status_carga": "SUAVE",
+    "status_readiness": "MODERADO",
+    "status_carga": "ELEVADA",
     "acao_hoje": "DESCANSO",
-    "analise_hoje": "Nenhum treino registrado hoje — dia de descanso adequado ao estado de recuperação parcial evidenciado pelo Body Battery de 39/100. Decisão correta dado o contexto de dados limitados e risco moderado de lesão ativo.",
-    "alerta": "Dados críticos ausentes (HRV, sono, CTL/ATL) — verificar sincronização do Garmin 965 imediatamente para não comprometer decisões de carga nos próximos dias."
+    "analise_hoje": "Dia de descanso completo justificado pelo Body Battery baixo (31/100) e má qualidade estrutural do sono. Nenhuma sessão executada ou recomendada.",
+    "alerta": "Arquitetura do sono severamente comprometida (deep 0.7h + REM 0.5h): priorizar higiene do sono esta noite, deitar às 22:30 conforme alvo."
   }
 }
