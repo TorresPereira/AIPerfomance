@@ -1,7 +1,7 @@
 {
-  "gerado_em": "2026-11-29T22:52:26.065467Z",
-  "semana_inicio": "2026-11-29",
-  "semana_fim": "2026-12-26",
+  "gerado_em": "2026-12-29T07:12:57.982492Z",
+  "semana_inicio": "2026-12-29",
+  "semana_fim": "2027-01-25",
   "config_usada": {
     "tipo_prova": "triathlon",
     "prova_categoria": "middle",
@@ -45,50 +45,10 @@
     {
       "numero": 1,
       "fase": "BASE",
-      "inicio": "2026-11-29",
-      "fim": "2026-12-05",
+      "inicio": "2026-12-29",
+      "fim": "2027-01-04",
       "dias": {
-        "2026-11-29": {
-          "dow": "dom",
-          "disponivel": true,
-          "longo_bike": true,
-          "longo_run": false,
-          "fase": "BASE",
-          "fixos": [],
-          "sessoes": [
-            {
-              "esporte": "bike",
-              "tipo": "Long Ride Base",
-              "duracao_min": 90,
-              "zona": "Z2",
-              "descricao": "Pedalada longa em ritmo aeróbico constante, foco em economia de movimento e resistência.",
-              "longo": true,
-              "estrutura": null,
-              "fixo": false
-            }
-          ]
-        },
-        "2026-11-30": {
-          "dow": "seg",
-          "disponivel": true,
-          "longo_bike": false,
-          "longo_run": false,
-          "fase": "BASE",
-          "fixos": [],
-          "sessoes": [
-            {
-              "esporte": "run",
-              "tipo": "Rodagem Fácil",
-              "duracao_min": 40,
-              "zona": "Z2",
-              "descricao": "Corrida leve de recuperação ativa, ritmo conversacional para absorver o esforço do domingo.",
-              "longo": false,
-              "estrutura": null,
-              "fixo": false
-            }
-          ]
-        },
-        "2026-12-01": {
+        "2026-12-29": {
           "dow": "ter",
           "disponivel": true,
           "longo_bike": false,
@@ -98,36 +58,17 @@
           "sessoes": [
             {
               "esporte": "run",
-              "tipo": "Intervalado 6x4min",
-              "duracao_min": 57,
-              "zona": "Z4",
-              "descricao": "Aquecimento, séries em Z4 com recuperação ativa, retorno calmo — foco em potência aeróbica.",
+              "tipo": "Rodagem leve",
+              "duracao_min": 40,
+              "zona": "Z2",
+              "descricao": "Corrida contínua em ritmo confortável, foco em cadência e postura.",
               "longo": false,
-              "estrutura": [
-                {
-                  "bloco": "aquecimento",
-                  "duracao_min": 12,
-                  "zona": "Z2"
-                },
-                {
-                  "bloco": "intervalado",
-                  "repeticoes": 6,
-                  "trabalho_min": 4,
-                  "trabalho_zona": "Z4",
-                  "descanso_min": 2,
-                  "descanso_zona": "Z1"
-                },
-                {
-                  "bloco": "volta_calma",
-                  "duracao_min": 9,
-                  "zona": "Z1"
-                }
-              ],
+              "estrutura": null,
               "fixo": false
             }
           ]
         },
-        "2026-12-02": {
+        "2026-12-30": {
           "dow": "qua",
           "disponivel": true,
           "longo_bike": false,
@@ -165,18 +106,18 @@
               "fixo": true
             },
             {
-              "esporte": "swim",
-              "tipo": "Natacao Base Tecnica",
+              "esporte": "bike",
+              "tipo": "Pedal base aeróbico",
               "duracao_min": 45,
-              "zona": "Z1",
-              "descricao": "Reduzida de Z2 para Z1 dado déficit de sono acumulado e treino intenso hoje — foco técnico puro sem carga cardíaca elevada.",
+              "zona": "Z2",
+              "descricao": "Pedalada contínua em cadência alta (85-95rpm), ritmo fácil e controlado.",
               "longo": false,
               "estrutura": null,
               "fixo": false
             }
           ]
         },
-        "2026-12-03": {
+        "2026-12-31": {
           "dow": "qui",
           "disponivel": true,
           "longo_bike": false,
@@ -185,29 +126,29 @@
           "fixos": [],
           "sessoes": [
             {
-              "esporte": "bike",
-              "tipo": "Tempo Bike 2x12min",
-              "duracao_min": 50,
-              "zona": "Z3",
-              "descricao": "Redução de 2x15 para 2x12min no Z3 devido ao volume acumulado hoje (~2h30 entre natações e futebol), preservando qualidade do estímulo sem risco de sobrecarga.",
+              "esporte": "run",
+              "tipo": "Intervalado 6x3min",
+              "duracao_min": 48,
+              "zona": "Z3-Z4",
+              "descricao": "Intervalos em ritmo de limiar, recuperação trotando entre séries.",
               "longo": false,
               "estrutura": [
                 {
                   "bloco": "aquecimento",
                   "duracao_min": 10,
-                  "zona": "Z2"
+                  "zona": "Z1"
                 },
                 {
                   "bloco": "intervalado",
-                  "repeticoes": 2,
-                  "trabalho_min": 15,
-                  "trabalho_zona": "Z3",
-                  "descanso_min": 5,
+                  "repeticoes": 6,
+                  "trabalho_min": 3,
+                  "trabalho_zona": "Z4",
+                  "descanso_min": 2,
                   "descanso_zona": "Z1"
                 },
                 {
                   "bloco": "volta_calma",
-                  "duracao_min": 10,
+                  "duracao_min": 8,
                   "zona": "Z1"
                 }
               ],
@@ -215,7 +156,7 @@
             }
           ]
         },
-        "2026-12-04": {
+        "2027-01-01": {
           "dow": "sex",
           "disponivel": true,
           "longo_bike": false,
@@ -224,7 +165,7 @@
           "fixos": [],
           "sessoes": []
         },
-        "2026-12-05": {
+        "2027-01-02": {
           "dow": "sab",
           "disponivel": true,
           "longo_bike": false,
@@ -234,25 +175,17 @@
           "sessoes": [
             {
               "esporte": "run",
-              "tipo": "Long Run Base",
+              "tipo": "Longão aeróbico",
               "duracao_min": 75,
               "zona": "Z2",
-              "descricao": "Corrida longa em ritmo aeróbico suave, foco em tempo em pé e resistência de base.",
+              "descricao": "Corrida longa em ritmo fácil e constante, foco em tempo em movimento e resistência aeróbica.",
               "longo": true,
               "estrutura": null,
               "fixo": false
             }
           ]
-        }
-      }
-    },
-    {
-      "numero": 2,
-      "fase": "BASE",
-      "inicio": "2026-12-06",
-      "fim": "2026-12-12",
-      "dias": {
-        "2026-12-06": {
+        },
+        "2027-01-03": {
           "dow": "dom",
           "disponivel": true,
           "longo_bike": true,
@@ -262,37 +195,34 @@
           "sessoes": [
             {
               "esporte": "bike",
-              "tipo": "Long Ride Base",
-              "duracao_min": 100,
+              "tipo": "Long ride base",
+              "duracao_min": 90,
               "zona": "Z2",
-              "descricao": "Pedalada longa em Z2, mantendo cadência estável — acúmulo de resistência aeróbica.",
+              "descricao": "Pedal longo em ritmo aeróbico estável, manter cadência e posição aerodinâmica.",
               "longo": true,
               "estrutura": null,
               "fixo": false
             }
           ]
         },
-        "2026-12-07": {
+        "2027-01-04": {
           "dow": "seg",
           "disponivel": true,
           "longo_bike": false,
           "longo_run": false,
           "fase": "BASE",
           "fixos": [],
-          "sessoes": [
-            {
-              "esporte": "run",
-              "tipo": "Rodagem Fácil",
-              "duracao_min": 40,
-              "zona": "Z2",
-              "descricao": "Corrida de recuperação ativa pós long ride, ritmo baixo e confortável.",
-              "longo": false,
-              "estrutura": null,
-              "fixo": false
-            }
-          ]
-        },
-        "2026-12-08": {
+          "sessoes": []
+        }
+      }
+    },
+    {
+      "numero": 2,
+      "fase": "BASE",
+      "inicio": "2027-01-05",
+      "fim": "2027-01-11",
+      "dias": {
+        "2027-01-05": {
           "dow": "ter",
           "disponivel": true,
           "longo_bike": false,
@@ -302,36 +232,17 @@
           "sessoes": [
             {
               "esporte": "run",
-              "tipo": "Intervalado 8x3min",
-              "duracao_min": 59,
-              "zona": "Z4",
-              "descricao": "Séries em Z4 com recuperação em Z1 — desenvolve velocidade e capacidade aeróbica.",
+              "tipo": "Rodagem leve",
+              "duracao_min": 40,
+              "zona": "Z2",
+              "descricao": "Corrida contínua em ritmo fácil de recuperação ativa após o fim de semana longo.",
               "longo": false,
-              "estrutura": [
-                {
-                  "bloco": "aquecimento",
-                  "duracao_min": 12,
-                  "zona": "Z2"
-                },
-                {
-                  "bloco": "intervalado",
-                  "repeticoes": 8,
-                  "trabalho_min": 3,
-                  "trabalho_zona": "Z4",
-                  "descanso_min": 1.5,
-                  "descanso_zona": "Z1"
-                },
-                {
-                  "bloco": "volta_calma",
-                  "duracao_min": 11,
-                  "zona": "Z1"
-                }
-              ],
+              "estrutura": null,
               "fixo": false
             }
           ]
         },
-        "2026-12-09": {
+        "2027-01-06": {
           "dow": "qua",
           "disponivel": true,
           "longo_bike": false,
@@ -369,18 +280,18 @@
               "fixo": true
             },
             {
-              "esporte": "swim",
-              "tipo": "Natacao Base Tecnica",
-              "duracao_min": 45,
-              "zona": "Z2",
-              "descricao": "Sessão fixa de natação — trabalho de braçada, drills e series curtas para manter economia de nado.",
+              "esporte": "bike",
+              "tipo": "Pedal com aceleradas",
+              "duracao_min": 50,
+              "zona": "Z2-Z3",
+              "descricao": "Pedal aeróbico com 4 aceleradas de 2min em Z3 para ativar sistema neuromuscular.",
               "longo": false,
               "estrutura": null,
               "fixo": false
             }
           ]
         },
-        "2026-12-10": {
+        "2027-01-07": {
           "dow": "qui",
           "disponivel": true,
           "longo_bike": false,
@@ -389,24 +300,209 @@
           "fixos": [],
           "sessoes": [
             {
-              "esporte": "bike",
-              "tipo": "Tempo Bike 3x12min",
-              "duracao_min": 61,
-              "zona": "Z3",
-              "descricao": "Três blocos de esforço em limiar aeróbico para aumentar eficiência na bike.",
+              "esporte": "run",
+              "tipo": "Tempo Run 20min",
+              "duracao_min": 43,
+              "zona": "Z3-Z4",
+              "descricao": "Bloco contínuo em ritmo de limiar após aquecimento, sustente esforço controlado.",
               "longo": false,
               "estrutura": [
                 {
                   "bloco": "aquecimento",
                   "duracao_min": 10,
-                  "zona": "Z2"
+                  "zona": "Z1"
                 },
                 {
                   "bloco": "intervalado",
-                  "repeticoes": 3,
-                  "trabalho_min": 12,
+                  "repeticoes": 1,
+                  "trabalho_min": 20,
                   "trabalho_zona": "Z3",
-                  "descanso_min": 4,
+                  "descanso_min": 0,
+                  "descanso_zona": "Z1"
+                },
+                {
+                  "bloco": "volta_calma",
+                  "duracao_min": 8,
+                  "zona": "Z1"
+                }
+              ],
+              "fixo": false
+            }
+          ]
+        },
+        "2027-01-08": {
+          "dow": "sex",
+          "disponivel": true,
+          "longo_bike": false,
+          "longo_run": false,
+          "fase": "BASE",
+          "fixos": [],
+          "sessoes": [
+            {
+              "esporte": "swim",
+              "tipo": "Natação técnica",
+              "duracao_min": 40,
+              "zona": "Z2",
+              "descricao": "Foco em técnica de braçada, exercícios de alinhamento corporal e respiração bilateral.",
+              "longo": false,
+              "estrutura": null,
+              "fixo": false
+            }
+          ]
+        },
+        "2027-01-09": {
+          "dow": "sab",
+          "disponivel": true,
+          "longo_bike": false,
+          "longo_run": true,
+          "fase": "BASE",
+          "fixos": [],
+          "sessoes": [
+            {
+              "esporte": "run",
+              "tipo": "Longão aeróbico",
+              "duracao_min": 80,
+              "zona": "Z2",
+              "descricao": "Corrida longa progressiva com os últimos 15min em ritmo ligeiramente mais forte (Z2 alto).",
+              "longo": true,
+              "estrutura": null,
+              "fixo": false
+            }
+          ]
+        },
+        "2027-01-10": {
+          "dow": "dom",
+          "disponivel": true,
+          "longo_bike": true,
+          "longo_run": false,
+          "fase": "BASE",
+          "fixos": [],
+          "sessoes": [
+            {
+              "esporte": "bike",
+              "tipo": "Long ride base",
+              "duracao_min": 100,
+              "zona": "Z2",
+              "descricao": "Pedal longo e constante em Z2, mantendo posição aero e nutrição ao longo do esforço.",
+              "longo": true,
+              "estrutura": null,
+              "fixo": false
+            }
+          ]
+        },
+        "2027-01-11": {
+          "dow": "seg",
+          "disponivel": true,
+          "longo_bike": false,
+          "longo_run": false,
+          "fase": "BASE",
+          "fixos": [],
+          "sessoes": []
+        }
+      }
+    },
+    {
+      "numero": 3,
+      "fase": "BASE",
+      "inicio": "2027-01-12",
+      "fim": "2027-01-18",
+      "dias": {
+        "2027-01-12": {
+          "dow": "ter",
+          "disponivel": true,
+          "longo_bike": false,
+          "longo_run": false,
+          "fase": "BASE",
+          "fixos": [],
+          "sessoes": [
+            {
+              "esporte": "run",
+              "tipo": "Rodagem moderada",
+              "duracao_min": 45,
+              "zona": "Z2",
+              "descricao": "Corrida contínua em ritmo aeróbico confortável, foco em cadência de 170-180ppm.",
+              "longo": false,
+              "estrutura": null,
+              "fixo": false
+            }
+          ]
+        },
+        "2027-01-13": {
+          "dow": "qua",
+          "disponivel": true,
+          "longo_bike": false,
+          "longo_run": false,
+          "fase": "BASE",
+          "fixos": [
+            {
+              "esporte": "swim",
+              "nome": "Natacao",
+              "duracao_min": 45
+            },
+            {
+              "esporte": "futebol",
+              "nome": "Futebol",
+              "duracao_min": 60
+            }
+          ],
+          "sessoes": [
+            {
+              "esporte": "swim",
+              "tipo": "Natacao",
+              "duracao_min": 45,
+              "zona": "—",
+              "descricao": "Atividade fixa",
+              "longo": false,
+              "fixo": true
+            },
+            {
+              "esporte": "futebol",
+              "tipo": "Futebol",
+              "duracao_min": 60,
+              "zona": "—",
+              "descricao": "Atividade fixa",
+              "longo": false,
+              "fixo": true
+            },
+            {
+              "esporte": "bike",
+              "tipo": "Pedal base aeróbico",
+              "duracao_min": 50,
+              "zona": "Z2",
+              "descricao": "Pedal contínuo em cadência elevada, trabalho de eficiência de pedalada.",
+              "longo": false,
+              "estrutura": null,
+              "fixo": false
+            }
+          ]
+        },
+        "2027-01-14": {
+          "dow": "qui",
+          "disponivel": true,
+          "longo_bike": false,
+          "longo_run": false,
+          "fase": "BASE",
+          "fixos": [],
+          "sessoes": [
+            {
+              "esporte": "run",
+              "tipo": "Intervalado 8x3min",
+              "duracao_min": 55,
+              "zona": "Z4",
+              "descricao": "Intervalos em ritmo forte de pista, recuperação trotando; atenção à forma no final das séries.",
+              "longo": false,
+              "estrutura": [
+                {
+                  "bloco": "aquecimento",
+                  "duracao_min": 12,
+                  "zona": "Z1"
+                },
+                {
+                  "bloco": "intervalado",
+                  "repeticoes": 8,
+                  "trabalho_min": 3,
+                  "trabalho_zona": "Z4",
+                  "descanso_min": 1.5,
                   "descanso_zona": "Z1"
                 },
                 {
@@ -419,16 +515,27 @@
             }
           ]
         },
-        "2026-12-11": {
+        "2027-01-15": {
           "dow": "sex",
           "disponivel": true,
           "longo_bike": false,
           "longo_run": false,
           "fase": "BASE",
           "fixos": [],
-          "sessoes": []
+          "sessoes": [
+            {
+              "esporte": "swim",
+              "tipo": "Natação resistência",
+              "duracao_min": 45,
+              "zona": "Z2",
+              "descricao": "Séries de 200m contínuos focando manutenção de técnica e ritmo aeróbico sustentado.",
+              "longo": false,
+              "estrutura": null,
+              "fixo": false
+            }
+          ]
         },
-        "2026-12-12": {
+        "2027-01-16": {
           "dow": "sab",
           "disponivel": true,
           "longo_bike": false,
@@ -438,25 +545,17 @@
           "sessoes": [
             {
               "esporte": "run",
-              "tipo": "Long Run Base",
-              "duracao_min": 65,
+              "tipo": "Longão aeróbico — pico",
+              "duracao_min": 90,
               "zona": "Z2",
-              "descricao": "Redução de 20min devido a treino não planejado em Z3/Z4 hoje, sono deficitário (5.2h, REM zero) e Body Battery 41 — preservar absorção da carga BASE sem risco de sobrecarga cumulativa.",
+              "descricao": "Maior corrida longa do bloco, ritmo fácil e constante, testar nutrição e hidratação em movimento.",
               "longo": true,
               "estrutura": null,
               "fixo": false
             }
           ]
-        }
-      }
-    },
-    {
-      "numero": 3,
-      "fase": "BASE",
-      "inicio": "2026-12-13",
-      "fim": "2026-12-19",
-      "dias": {
-        "2026-12-13": {
+        },
+        "2027-01-17": {
           "dow": "dom",
           "disponivel": true,
           "longo_bike": true,
@@ -466,241 +565,44 @@
           "sessoes": [
             {
               "esporte": "bike",
-              "tipo": "Long Ride Base",
-              "duracao_min": 75,
+              "tipo": "Long ride com brick curto",
+              "duracao_min": 110,
               "zona": "Z2",
-              "descricao": "Redução de 110 para 75min dado Body Battery crítico hoje e ausência de confirmação de sono recuperador — condicional a BB > 40 amanhã, senão migrar para Z1 com FC teto 140bpm.",
+              "descricao": "Pedal longo seguido de 10min de corrida imediata (brick), transição rápida para adaptar pernas.",
               "longo": true,
+              "estrutura": null,
+              "fixo": false
+            },
+            {
+              "esporte": "run",
+              "tipo": "Brick run",
+              "duracao_min": 15,
+              "zona": "Z2",
+              "descricao": "Corrida imediata após o bike, foco em adaptar a passada e manter ritmo aeróbico.",
+              "longo": false,
               "estrutura": null,
               "fixo": false
             }
           ]
         },
-        "2026-12-14": {
+        "2027-01-18": {
           "dow": "seg",
           "disponivel": true,
           "longo_bike": false,
           "longo_run": false,
           "fase": "BASE",
           "fixos": [],
-          "sessoes": [
-            {
-              "esporte": "run",
-              "tipo": "Rodagem Fácil",
-              "duracao_min": 45,
-              "zona": "Z2",
-              "descricao": "Trote fácil de recuperação ativa após o long ride do domingo.",
-              "longo": false,
-              "estrutura": null,
-              "fixo": false
-            }
-          ]
-        },
-        "2026-12-15": {
-          "dow": "ter",
-          "disponivel": true,
-          "longo_bike": false,
-          "longo_run": false,
-          "fase": "BASE",
-          "fixos": [],
-          "sessoes": [
-            {
-              "esporte": "run",
-              "tipo": "Tempo Run 3x8min",
-              "duracao_min": 54,
-              "zona": "Z3",
-              "descricao": "Redução dos intervalos de 10 para 8min devido a sono deficitário acumulado e Body Battery baixo previsto para amanhã.",
-              "longo": false,
-              "estrutura": [
-                {
-                  "bloco": "aquecimento",
-                  "duracao_min": 12,
-                  "zona": "Z2"
-                },
-                {
-                  "bloco": "intervalado",
-                  "repeticoes": 3,
-                  "trabalho_min": 10,
-                  "trabalho_zona": "Z3",
-                  "descanso_min": 3,
-                  "descanso_zona": "Z1"
-                },
-                {
-                  "bloco": "volta_calma",
-                  "duracao_min": 14,
-                  "zona": "Z1"
-                }
-              ],
-              "fixo": false
-            }
-          ]
-        },
-        "2026-12-16": {
-          "dow": "qua",
-          "disponivel": true,
-          "longo_bike": false,
-          "longo_run": false,
-          "fase": "BASE",
-          "fixos": [
-            {
-              "esporte": "swim",
-              "nome": "Natacao",
-              "duracao_min": 45
-            },
-            {
-              "esporte": "futebol",
-              "nome": "Futebol",
-              "duracao_min": 60
-            }
-          ],
-          "sessoes": [
-            {
-              "esporte": "swim",
-              "tipo": "Natacao",
-              "duracao_min": 45,
-              "zona": "—",
-              "descricao": "Atividade fixa",
-              "longo": false,
-              "fixo": true
-            },
-            {
-              "esporte": "futebol",
-              "tipo": "Futebol",
-              "duracao_min": 60,
-              "zona": "—",
-              "descricao": "Atividade fixa",
-              "longo": false,
-              "fixo": true
-            },
-            {
-              "esporte": "swim",
-              "tipo": "Natacao",
-              "duracao_min": 45,
-              "zona": "Z2",
-              "descricao": "Sessão fixa de natação — ênfase em drills de posição e series de 100m para manter forma de nado.",
-              "longo": false,
-              "estrutura": null,
-              "fixo": false
-            }
-          ]
-        },
-        "2026-12-17": {
-          "dow": "qui",
-          "disponivel": true,
-          "longo_bike": false,
-          "longo_run": false,
-          "fase": "BASE",
-          "fixos": [],
-          "sessoes": [
-            {
-              "esporte": "bike",
-              "tipo": "Tempo Bike 1x20min",
-              "duracao_min": 50,
-              "zona": "Z3",
-              "descricao": "Redução de 2x20min para 1x20min devido a sobrecarga Garmin ativa, Body Battery baixo e sono deficitário acumulado — preservar qualidade do estímulo único em vez de acumular fadiga com volume excessivo.",
-              "longo": false,
-              "estrutura": [
-                {
-                  "bloco": "aquecimento",
-                  "duracao_min": 10,
-                  "zona": "Z2"
-                },
-                {
-                  "bloco": "intervalado",
-                  "repeticoes": 2,
-                  "trabalho_min": 20,
-                  "trabalho_zona": "Z3",
-                  "descanso_min": 5,
-                  "descanso_zona": "Z1"
-                },
-                {
-                  "bloco": "volta_calma",
-                  "duracao_min": 10,
-                  "zona": "Z1"
-                }
-              ],
-              "fixo": false
-            }
-          ]
-        },
-        "2026-12-18": {
-          "dow": "sex",
-          "disponivel": true,
-          "longo_bike": false,
-          "longo_run": false,
-          "fase": "BASE",
-          "fixos": [],
           "sessoes": []
-        },
-        "2026-12-19": {
-          "dow": "sab",
-          "disponivel": true,
-          "longo_bike": false,
-          "longo_run": true,
-          "fase": "BASE",
-          "fixos": [],
-          "sessoes": [
-            {
-              "esporte": "run",
-              "tipo": "Long Run Base",
-              "duracao_min": 70,
-              "zona": "Z2",
-              "descricao": "Body Battery 22/100 e sono insuficiente registrado exigem redução de 95min para 70min; manter Z2 estrito com FC teto 145bpm para não comprometer recuperação semanal.",
-              "longo": true,
-              "estrutura": null,
-              "fixo": false
-            }
-          ]
         }
       }
     },
     {
       "numero": 4,
       "fase": "BASE",
-      "inicio": "2026-12-20",
-      "fim": "2026-12-26",
+      "inicio": "2027-01-19",
+      "fim": "2027-01-25",
       "dias": {
-        "2026-12-20": {
-          "dow": "dom",
-          "disponivel": true,
-          "longo_bike": true,
-          "longo_run": false,
-          "fase": "BASE",
-          "fixos": [],
-          "sessoes": [
-            {
-              "esporte": "bike",
-              "tipo": "Long Ride Recuperação",
-              "duracao_min": 70,
-              "zona": "Z1",
-              "descricao": "Pedalada longa de recuperação — semana 4 (redução de volume), ritmo muito leve.",
-              "longo": true,
-              "estrutura": null,
-              "fixo": false
-            }
-          ]
-        },
-        "2026-12-21": {
-          "dow": "seg",
-          "disponivel": true,
-          "longo_bike": false,
-          "longo_run": false,
-          "fase": "BASE",
-          "fixos": [],
-          "sessoes": [
-            {
-              "esporte": "run",
-              "tipo": "Rodagem Fácil",
-              "duracao_min": 30,
-              "zona": "Z1",
-              "descricao": "Trote leve de recuperação ativa, pernas soltas após semana de pico.",
-              "longo": false,
-              "estrutura": null,
-              "fixo": false
-            }
-          ]
-        },
-        "2026-12-22": {
+        "2027-01-19": {
           "dow": "ter",
           "disponivel": true,
           "longo_bike": false,
@@ -710,36 +612,17 @@
           "sessoes": [
             {
               "esporte": "run",
-              "tipo": "Intervalado 4x3min",
-              "duracao_min": 38,
-              "zona": "Z4",
-              "descricao": "Série curta para manter estímulo neuromuscular na semana de recuperação.",
+              "tipo": "Rodagem leve recuperação",
+              "duracao_min": 35,
+              "zona": "Z1-Z2",
+              "descricao": "Corrida muito leve de recuperação ativa, sem pressão de ritmo, semana de redução de carga.",
               "longo": false,
-              "estrutura": [
-                {
-                  "bloco": "aquecimento",
-                  "duracao_min": 10,
-                  "zona": "Z2"
-                },
-                {
-                  "bloco": "intervalado",
-                  "repeticoes": 4,
-                  "trabalho_min": 3,
-                  "trabalho_zona": "Z4",
-                  "descanso_min": 1.5,
-                  "descanso_zona": "Z1"
-                },
-                {
-                  "bloco": "volta_calma",
-                  "duracao_min": 10,
-                  "zona": "Z1"
-                }
-              ],
+              "estrutura": null,
               "fixo": false
             }
           ]
         },
-        "2026-12-23": {
+        "2027-01-20": {
           "dow": "qua",
           "disponivel": true,
           "longo_bike": false,
@@ -777,27 +660,57 @@
               "fixo": true
             },
             {
-              "esporte": "swim",
-              "tipo": "Natacao Base Tecnica",
-              "duracao_min": 45,
-              "zona": "Z2",
-              "descricao": "Sessão fixa de natação — semana de recuperação, foco total em técnica e fluidez.",
+              "esporte": "bike",
+              "tipo": "Pedal leve recuperação",
+              "duracao_min": 40,
+              "zona": "Z1-Z2",
+              "descricao": "Pedalada suave de recuperação, cadência livre, sem esforço, manter mobilidade articular.",
               "longo": false,
               "estrutura": null,
               "fixo": false
             }
           ]
         },
-        "2026-12-24": {
+        "2027-01-21": {
           "dow": "qui",
           "disponivel": true,
           "longo_bike": false,
           "longo_run": false,
           "fase": "BASE",
           "fixos": [],
-          "sessoes": []
+          "sessoes": [
+            {
+              "esporte": "run",
+              "tipo": "Intervalado curto 4x3min",
+              "duracao_min": 38,
+              "zona": "Z3-Z4",
+              "descricao": "Intervalos reduzidos na semana de recuperação, manter qualidade mas menor volume total.",
+              "longo": false,
+              "estrutura": [
+                {
+                  "bloco": "aquecimento",
+                  "duracao_min": 10,
+                  "zona": "Z1"
+                },
+                {
+                  "bloco": "intervalado",
+                  "repeticoes": 4,
+                  "trabalho_min": 3,
+                  "trabalho_zona": "Z4",
+                  "descanso_min": 2,
+                  "descanso_zona": "Z1"
+                },
+                {
+                  "bloco": "volta_calma",
+                  "duracao_min": 8,
+                  "zona": "Z1"
+                }
+              ],
+              "fixo": false
+            }
+          ]
         },
-        "2026-12-25": {
+        "2027-01-22": {
           "dow": "sex",
           "disponivel": true,
           "longo_bike": false,
@@ -806,7 +719,7 @@
           "fixos": [],
           "sessoes": []
         },
-        "2026-12-26": {
+        "2027-01-23": {
           "dow": "sab",
           "disponivel": true,
           "longo_bike": false,
@@ -816,15 +729,44 @@
           "sessoes": [
             {
               "esporte": "run",
-              "tipo": "Long Run Recuperação",
+              "tipo": "Longão reduzido",
               "duracao_min": 55,
               "zona": "Z2",
-              "descricao": "Corrida longa reduzida — semana 4 de recuperação, ritmo fácil e confortável.",
+              "descricao": "Corrida longa reduzida da semana de recuperação, ritmo fácil e sem pressão de distância.",
               "longo": true,
               "estrutura": null,
               "fixo": false
             }
           ]
+        },
+        "2027-01-24": {
+          "dow": "dom",
+          "disponivel": true,
+          "longo_bike": true,
+          "longo_run": false,
+          "fase": "BASE",
+          "fixos": [],
+          "sessoes": [
+            {
+              "esporte": "bike",
+              "tipo": "Long ride reduzido",
+              "duracao_min": 65,
+              "zona": "Z2",
+              "descricao": "Pedal longo reduzido, ritmo aeróbico fácil, foco em recuperar qualidade de movimento.",
+              "longo": true,
+              "estrutura": null,
+              "fixo": false
+            }
+          ]
+        },
+        "2027-01-25": {
+          "dow": "seg",
+          "disponivel": true,
+          "longo_bike": false,
+          "longo_run": false,
+          "fase": "BASE",
+          "fixos": [],
+          "sessoes": []
         }
       }
     }
