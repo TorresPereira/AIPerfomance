@@ -1,43 +1,43 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T07:01:23.306127Z",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T07:01:46.234738Z",
   "saude": {
-    "hrv": 48,
+    "hrv": 44,
     "hrv_7d": 30,
     "hrv_status": "balanced",
-    "hrv_baseline_low": 30,
+    "hrv_baseline_low": 29,
     "hrv_baseline_high": 37,
-    "rhr": 67,
+    "rhr": 66,
     "rhr_baseline": null,
-    "sono_h": 8.3,
-    "sono_score": 42,
-    "sono_deep": 0.7,
-    "sono_rem": 0.5,
-    "sono_awake": 75.0,
-    "body_battery": 31,
-    "stress_avg": 37,
-    "stress_rest": 36.03,
-    "atl": 315.0,
-    "ctl": 1260.0,
+    "sono_h": 6.3,
+    "sono_score": 61,
+    "sono_deep": 1.4,
+    "sono_rem": 0.2,
+    "sono_awake": 14.0,
+    "body_battery": 34,
+    "stress_avg": 23,
+    "stress_rest": 63.07,
+    "atl": 332.0,
+    "ctl": 1329.0,
     "tsb": null,
     "acwr": null,
     "load_3d": null,
-    "load_aerobic_low": 685.0,
+    "load_aerobic_low": 755.0,
     "load_aerobic_high": 468.0,
     "load_anaerobic": 107.0,
-    "load_total_month": 1260.0,
-    "load_target_low": "253–654",
-    "load_target_high": "480–881",
+    "load_total_month": 1329.0,
+    "load_target_low": "207–535",
+    "load_target_high": "393–720",
     "training_status": "Produtivo",
     "fitness_trend": "Melhorando",
     "training_readiness": null,
     "vo2max": 47.0,
     "peso": null,
     "previsoes": {
-      "5K": 1427,
-      "10K": 3102,
-      "Meia": 7106,
-      "Maratona": 15779
+      "5K": 1432,
+      "10K": 3113,
+      "Meia": 7122,
+      "Maratona": 15820
     },
     "risco_lesao": "MODERADO",
     "risco_cor": "#FFB800",
@@ -55,43 +55,64 @@
     },
     "sono_alvo_h": 8.0,
     "sono_deita": "22:30",
-    "sono_deficit_h": -0.3
+    "sono_deficit_h": 1.7
   },
   "ontem": [
     {
       "mod": "bike",
       "icone": "🚴",
-      "nome": "Erkrath Cycling",
-      "dist": "17.9km",
-      "dur": "40m13s",
-      "fc": 146.0,
-      "fc_max": 181.0,
-      "cal": 454.0,
-      "cad": 76.0,
-      "tss": 45.0,
-      "np": 163.0,
+      "nome": "Erkrath eBiking",
+      "dist": "8.7km",
+      "dur": "23m35s",
+      "fc": 127.0,
+      "fc_max": 159.0,
+      "cal": 253.0,
+      "cad": 70.0,
+      "tss": null,
+      "np": null,
       "swolf": null,
-      "aerobic_te": 3.200000047683716,
-      "anaerobic_te": 1.600000023841858,
-      "elev": 174.0,
-      "perf": "26.7km/h",
+      "aerobic_te": 2.299999952316284,
+      "anaerobic_te": 0.8999999761581421,
+      "elev": 66.0,
+      "perf": "22.0km/h",
       "pl": "Velocidade",
-      "_dist_m": 17892.560546875,
-      "_dur_s": 2413.59912109375
+      "_dist_m": 8670.259765625,
+      "_dur_s": 1415.592041015625
+    },
+    {
+      "mod": "swim",
+      "icone": "🏊",
+      "nome": "Pool Swim",
+      "dist": "1125m",
+      "dur": "49m44s",
+      "fc": 118.0,
+      "fc_max": 148.0,
+      "cal": 411.0,
+      "cad": null,
+      "tss": null,
+      "np": null,
+      "swolf": 12.5,
+      "aerobic_te": 2.299999952316284,
+      "anaerobic_te": 0.5,
+      "elev": null,
+      "perf": "4:25/100m",
+      "pl": "Pace",
+      "_dist_m": 1125.0,
+      "_dur_s": 2984.2119140625
     }
   ],
   "hoje": [],
   "amanha": [],
   "hoje_feito": [],
   "semana": {
-    "swim_km": 0,
-    "swim_min": 0,
-    "bike_km": 0,
-    "bike_min": 0,
+    "swim_km": 1.1,
+    "swim_min": 49.7,
+    "bike_km": 8.7,
+    "bike_min": 23.6,
     "run_km": 0,
     "run_min": 0,
-    "total_tss": 0,
-    "n_treinos": 0
+    "total_tss": 0.0,
+    "n_treinos": 2
   },
   "semana_passada": {
     "swim_km": 0,
@@ -102,18 +123,14 @@
     "run_min": 84.4
   },
   "clima": {
-    "temp_max": 10.0,
-    "temp_min": 7.3,
-    "chuva_pct": 100,
-    "vento_kmh": 20.2,
-    "temp_atual": 10.0,
+    "temp_max": 7.9,
+    "temp_min": 5.7,
+    "chuva_pct": 38,
+    "vento_kmh": 17.3,
+    "temp_atual": 6.8,
     "emoji": "🌧️"
   },
   "hrv_7dias": [
-    {
-      "date": "2026-12-22",
-      "value": 47.0
-    },
     {
       "date": "2026-12-23",
       "value": 57.0
@@ -137,13 +154,13 @@
     {
       "date": "2026-12-28",
       "value": 48.0
+    },
+    {
+      "date": "2026-12-29",
+      "value": 44.0
     }
   ],
   "vo2max_hist": [
-    {
-      "date": "2026-12-14",
-      "value": 47.6
-    },
     {
       "date": "2026-12-15",
       "value": 47.5
@@ -199,15 +216,14 @@
     {
       "date": "2026-12-28",
       "value": 47.0
+    },
+    {
+      "date": "2026-12-29",
+      "value": 47.0
     }
   ],
   "prs": [],
   "sono_performance": [
-    {
-      "date": "2026-12-15",
-      "sono": 8.0,
-      "te": 4.1
-    },
     {
       "date": "2026-12-16",
       "sono": 6.1,
@@ -242,9 +258,21 @@
       "date": "2026-12-27",
       "sono": 5.3,
       "te": 3.2
+    },
+    {
+      "date": "2026-12-28",
+      "sono": 8.3,
+      "te": 2.3
     }
   ],
   "mes": {
+    "2026-12-28": {
+      "planejados": [],
+      "feitos": [
+        "🚴",
+        "🏊"
+      ]
+    },
     "2026-12-27": {
       "planejados": [],
       "feitos": [
@@ -422,20 +450,20 @@
   },
   "plano_meta": {},
   "insights": {
-    "frase": "Recuperação ativa: o descanso também é treino.",
-    "sec_readiness": "HRV 48ms representa +18ms acima da média 7d (30ms), sinal positivo de recuperação aguda, mas ainda abaixo do baseline superior (37ms). Sono de 8.3h no volume, porém score 42 é baixo com apenas 0.7h deep e 0.5h REM — arquitetura do sono comprometida. Body Battery 31/100 indica reserva energética reduzida apesar do HRV elevado; prioridade é recuperação real.",
-    "sec_treino_ontem": "Bike Erkrath de 40min com FC média 146bpm e pico de 181bpm — FC máxima elevada sugere esforço anaeróbico pontual em percurso provavelmente com subidas. Potência média 163W com TSS 45 é carga moderada-baixa, TE aeróbico 3.2 indica estímulo útil. Cadência 76rpm está abaixo do ideal (85-90rpm), reduzindo eficiência neuromuscular.",
-    "sec_carga": "Z1 mensal em 685 ultrapassa o teto do target (654), indicando ligeiro excesso de volume leve; Z2 em 468 está dentro do range (480-881) mas próximo do piso. CTL estimado de 1260 com ATL 315 aponta acúmulo de carga relevante e risco de lesão classificado como MODERADO — atenção ao incremento. Volume semanal zerado hoje sugere janela de recuperação ativa.",
-    "sec_hoje": "Nenhum treino agendado ou executado hoje — dia de descanso completo. Dado o Body Battery de 31/100 e qualidade de sono ruim (deep+REM totalizando apenas 1.2h), o descanso é a decisão correta. Nenhuma sessão recomendada; foco em recuperação passiva e qualidade do próximo sono.",
-    "sec_ajuste": "Manter descanso total hoje. Nenhuma carga adicional justificada com Body Battery 31 e arquitetura de sono comprometida.",
-    "sec_alertas": "Qualidade do sono crítica: deep 0.7h e REM 0.5h totalizam apenas 1.2h de sono restaurador em 8.3h totais — eficiência estrutural muito baixa. Body Battery 31 não reflete o HRV positivo, indicando que a recuperação ainda é incompleta. Cadência no bike (76rpm) deve ser corrigida nas próximas sessões para 85-90rpm.",
-    "sec_nutricao": "Sem treino hoje: foco em alimentação normocalórica com ênfase em micronutrientes e hidratação de 35-40ml/kg. Pós-sono: 30g proteína no café da manhã para suporte à recuperação muscular; evitar deficit calórico que comprometa regeneração.",
+    "frase": "Recuperação ativa: base sólida para dias mais intensos.",
+    "sec_readiness": "HRV de 44ms está +14ms acima da média de 7 dias (30ms) e acima do baseline (29–37ms), sinal positivo de recuperação autonômica. Sono de 6.3h com score 61 é insuficiente: REM crítico em apenas 0.2h e déficit de 1.7h comprometem recuperação neural e hormonal. Body Battery em 34/100 com stress médio de 23 indica reserva energética limitada para esforço significativo hoje.",
+    "sec_treino_ontem": "Bike (eBike) de 8.7km a 22km/h com FC média 127bpm representa esforço leve-moderado (TE 2.3), adequado para volume baixo. Natação de 1125m em 49:44 com SWOLF 12.5 e FC 118bpm (TE 2.3) indica técnica razoável mas pace de 4:25/100m sugere espaço para ganho de eficiência de braçada. Ambas as sessões ficaram dentro de Z1/Z2 — execução correta para o contexto de recuperação.",
+    "sec_carga": "Z1 mensal em 755 (acima do target máximo de 535) e Z2 em 468 (dentro do target 393–720) mostram excesso de volume aeróbico leve sem proporcionalidade. Z3+ em apenas 107 é baixo, mas CTL estimado em 1329 com ATL 332 sugere acúmulo de carga sem pico recente — risco de lesão classificado como MODERADO deve ser monitorado. Volume semanal atual (natação 1.1km, bike 8.7km, corrida 0km) é extremamente baixo, especialmente sem corrida.",
+    "sec_hoje": "Nenhum treino está agendado para hoje — dia de descanso ativo indicado. Dado o sono deficiente (6.3h, REM 0.2h) e Body Battery em 34/100, o descanso completo ou mobilidade leve de 20–30min é a escolha correta. Não há justificativa fisiológica para inserir sessão estruturada hoje.",
+    "sec_ajuste": "Manter descanso total. Se optar por atividade voluntária, limitar a mobilidade/alongamento de 20min, FC abaixo de 110bpm, sem componente de carga.",
+    "sec_alertas": "REM em 0.2h é criticamente baixo — risco de déficit cognitivo e hormonal acumulado. Ausência de corrida na semana atual exige reintrodução gradual nos próximos dias para não perder especificidade de Half Ironman. Z1 mensal supera target máximo — evitar adicionar volume leve desnecessário.",
+    "sec_nutricao": "Sem treino hoje: foco em alimentação normocalórica com ênfase em carboidratos complexos (200–250g/dia) para recarregar glicogênio e 1.6–1.8g/kg de proteína para recuperação muscular. Hidratação mínima de 2.5L ao longo do dia; priorizar dormir às 22:30 para atingir 8h de sono e reduzir déficit acumulado.",
     "sec_amanha": null,
     "amanha_ajustado": [],
     "status_readiness": "MODERADO",
-    "status_carga": "ELEVADA",
+    "status_carga": "SUAVE",
     "acao_hoje": "DESCANSO",
-    "analise_hoje": "Dia de descanso completo justificado pelo Body Battery baixo (31/100) e má qualidade estrutural do sono. Nenhuma sessão executada ou recomendada.",
-    "alerta": "Arquitetura do sono severamente comprometida (deep 0.7h + REM 0.5h): priorizar higiene do sono esta noite, deitar às 22:30 conforme alvo."
+    "analise_hoje": "Nenhum treino registrado ou planejado para hoje — decisão fisiologicamente correta dado o Body Battery em 34/100 e sono com REM crítico de 0.2h. Prioridade absoluta é recuperação.",
+    "alerta": "REM de apenas 0.2h nas últimas noites sinaliza risco de supressão hormonal e recuperação inadequada — sono deve ser tratado como treino prioritário esta semana."
   }
 }
