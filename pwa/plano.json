@@ -127,10 +127,10 @@
           "sessoes": [
             {
               "esporte": "run",
-              "tipo": "Intervalado 6x3min",
-              "duracao_min": 48,
-              "zona": "Z3-Z4",
-              "descricao": "Intervalos em ritmo de limiar, recuperação trotando entre séries.",
+              "tipo": "Intervalado 4x3min",
+              "duracao_min": 46,
+              "zona": "Z3",
+              "descricao": "Redução de 6 para 4 repetições dado déficit de REM acumulado, zero corrida na semana e fadiga neuromuscular residual do snowboard — FC teto 168bpm, sem Z4.",
               "longo": false,
               "estrutura": [
                 {
