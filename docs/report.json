@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T07:01:48.011894Z",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T07:01:16.453545Z",
   "saude": {
     "hrv": null,
     "hrv_7d": null,
@@ -12,9 +12,9 @@
     "sono_deep": 0.0,
     "sono_rem": 0.0,
     "sono_awake": 0.0,
-    "body_battery": 24,
-    "stress_avg": 35,
-    "stress_rest": 12.65,
+    "body_battery": 0,
+    "stress_avg": 46,
+    "stress_rest": 1.29,
     "atl": null,
     "ctl": null,
     "tsb": null,
@@ -32,10 +32,10 @@
     "vo2max": null,
     "peso": null,
     "previsoes": {
-      "5K": 1441,
-      "10K": 3134,
-      "Meia": 7154,
-      "Maratona": 15898
+      "5K": 1435,
+      "10K": 3129,
+      "Meia": 7153,
+      "Maratona": 15908
     },
     "risco_lesao": "MODERADO",
     "risco_cor": "#FFB800",
@@ -55,30 +55,52 @@
     "sono_deita": "22:30",
     "sono_deficit_h": null
   },
-  "ontem": [],
-  "hoje": [
+  "ontem": [
+    {
+      "mod": "run",
+      "icone": "🏃",
+      "nome": "Erkrath Running",
+      "dist": "5.0km",
+      "dur": "54m02s",
+      "fc": 108.0,
+      "fc_max": 130.0,
+      "cal": 363.0,
+      "cad": 145.71875,
+      "tss": null,
+      "np": 200.0,
+      "swolf": null,
+      "aerobic_te": 1.399999976158142,
+      "anaerobic_te": 0.0,
+      "elev": 32.0,
+      "perf": "10:47/km",
+      "pl": "Pace",
+      "_dist_m": 5005.1298828125,
+      "_dur_s": 3242.549072265625
+    }
+  ],
+  "hoje": [],
+  "amanha": [
     {
       "icone": "🏃",
-      "nome": "Intervalado 4x3min",
+      "nome": "Longão aeróbico",
       "tipo": "run",
-      "dur": "46min",
+      "dur": "75min",
       "dist": "—",
       "passos": [
-        "Redução de 6 para 4 repetições dado déficit de REM acumulado, zero corrida na semana e fadiga neuromuscular residual do snowboard — FC teto 168bpm, sem Z4."
+        "Mantido conforme plano BASE; FC teto 145bpm e cadência alvo 170spm para corrigir déficit mecânico identificado ontem."
       ]
     }
   ],
-  "amanha": [],
   "hoje_feito": [],
   "semana": {
     "swim_km": 1.1,
     "swim_min": 49.7,
     "bike_km": 8.7,
     "bike_min": 23.6,
-    "run_km": 0,
-    "run_min": 0,
+    "run_km": 5.0,
+    "run_min": 54.0,
     "total_tss": 0.0,
-    "n_treinos": 3
+    "n_treinos": 4
   },
   "semana_passada": {
     "swim_km": 0,
@@ -89,18 +111,14 @@
     "run_min": 84.4
   },
   "clima": {
-    "temp_max": 7.5,
-    "temp_min": 4.0,
+    "temp_max": 4.8,
+    "temp_min": 1.1,
     "chuva_pct": 100,
-    "vento_kmh": 26.3,
-    "temp_atual": 5.7,
+    "vento_kmh": 26.6,
+    "temp_atual": 3.6,
     "emoji": "🌧️"
   },
   "hrv_7dias": [
-    {
-      "date": "2026-12-25",
-      "value": 50.0
-    },
     {
       "date": "2026-12-26",
       "value": 45.0
@@ -123,14 +141,14 @@
     },
     {
       "date": "2026-12-31",
+      "value": 65.0
+    },
+    {
+      "date": "2027-01-01",
       "value": null
     }
   ],
   "vo2max_hist": [
-    {
-      "date": "2026-12-16",
-      "value": 47.5
-    },
     {
       "date": "2026-12-17",
       "value": 47.3
@@ -186,15 +204,14 @@
     {
       "date": "2026-12-30",
       "value": 47.0
+    },
+    {
+      "date": "2026-12-31",
+      "value": 47.0
     }
   ],
   "prs": [],
   "sono_performance": [
-    {
-      "date": "2026-12-18",
-      "sono": 8.1,
-      "te": 3.1
-    },
     {
       "date": "2026-12-20",
       "sono": 6.8,
@@ -224,105 +241,33 @@
       "date": "2026-12-29",
       "sono": 6.3,
       "te": 2.0
+    },
+    {
+      "date": "2026-12-31",
+      "sono": 7.0,
+      "te": 1.4
     }
   ],
   "mes": {
-    "2026-12-29": {
+    "2027-01-02": {
       "planejados": [
         "🏃"
       ],
-      "feitos": [
-        "⚡"
-      ]
+      "feitos": []
     },
-    "2026-12-28": {
-      "planejados": [],
-      "feitos": [
-        "🚴",
-        "🏊"
-      ]
-    },
-    "2026-12-27": {
-      "planejados": [],
-      "feitos": [
+    "2027-01-03": {
+      "planejados": [
         "🚴"
-      ]
+      ],
+      "feitos": []
     },
-    "2026-12-26": {
-      "planejados": [],
-      "feitos": [
+    "2027-01-05": {
+      "planejados": [
         "🏃"
-      ]
+      ],
+      "feitos": []
     },
-    "2026-12-21": {
-      "planejados": [],
-      "feitos": [
-        "🏃"
-      ]
-    },
-    "2026-12-20": {
-      "planejados": [],
-      "feitos": [
-        "🏃"
-      ]
-    },
-    "2026-12-18": {
-      "planejados": [],
-      "feitos": [
-        "🏊",
-        "🚴"
-      ]
-    },
-    "2026-12-17": {
-      "planejados": [],
-      "feitos": [
-        "🏃"
-      ]
-    },
-    "2026-12-16": {
-      "planejados": [],
-      "feitos": [
-        "🚴",
-        "🏊"
-      ]
-    },
-    "2026-12-15": {
-      "planejados": [],
-      "feitos": [
-        "🏃"
-      ]
-    },
-    "2026-12-13": {
-      "planejados": [],
-      "feitos": [
-        "🏃"
-      ]
-    },
-    "2026-12-11": {
-      "planejados": [],
-      "feitos": [
-        "🏃"
-      ]
-    },
-    "2026-12-05": {
-      "planejados": [],
-      "feitos": [
-        "🏃"
-      ]
-    },
-    "2026-12-03": {
-      "planejados": [],
-      "feitos": [
-        "🏃"
-      ]
-    },
-    "2026-12-02": {
-      "planejados": [],
-      "feitos": [
-        "🏃"
-      ]
-    },
-    "2026-12-30": {
+    "2027-01-06": {
       "planejados": [
         "🏊",
         "⚡",
@@ -330,9 +275,98 @@
       ],
       "feitos": []
     },
-    "2026-12-31": {
+    "2027-01-07": {
       "planejados": [
         "🏃"
+      ],
+      "feitos": []
+    },
+    "2027-01-08": {
+      "planejados": [
+        "🏊"
+      ],
+      "feitos": []
+    },
+    "2027-01-09": {
+      "planejados": [
+        "🏃"
+      ],
+      "feitos": []
+    },
+    "2027-01-10": {
+      "planejados": [
+        "🚴"
+      ],
+      "feitos": []
+    },
+    "2027-01-12": {
+      "planejados": [
+        "🏃"
+      ],
+      "feitos": []
+    },
+    "2027-01-13": {
+      "planejados": [
+        "🏊",
+        "⚡",
+        "🚴"
+      ],
+      "feitos": []
+    },
+    "2027-01-14": {
+      "planejados": [
+        "🏃"
+      ],
+      "feitos": []
+    },
+    "2027-01-15": {
+      "planejados": [
+        "🏊"
+      ],
+      "feitos": []
+    },
+    "2027-01-16": {
+      "planejados": [
+        "🏃"
+      ],
+      "feitos": []
+    },
+    "2027-01-17": {
+      "planejados": [
+        "🚴",
+        "🏃"
+      ],
+      "feitos": []
+    },
+    "2027-01-19": {
+      "planejados": [
+        "🏃"
+      ],
+      "feitos": []
+    },
+    "2027-01-20": {
+      "planejados": [
+        "🏊",
+        "⚡",
+        "🚴"
+      ],
+      "feitos": []
+    },
+    "2027-01-21": {
+      "planejados": [
+        "🏃"
+      ],
+      "feitos": []
+    },
+    "2027-01-23": {
+      "planejados": [
+        "🏃"
+      ],
+      "feitos": []
+    },
+    "2027-01-24": {
+      "planejados": [
+        "🚴"
       ],
       "feitos": []
     }
@@ -342,20 +376,28 @@
     "fase": "BASE"
   },
   "insights": {
-    "frase": "Body Battery baixo exige precisão, não improviso.",
-    "sec_readiness": "HRV e dados de sono indisponíveis, impedindo avaliação de recuperação autonômica precisa. RHR de 69 bpm é o único marcador disponível — sem baseline para comparação. Body Battery em 24/100 com stress médio de 35 indica recuperação claramente insuficiente para carga intensa.",
-    "sec_treino_ontem": null,
-    "sec_carga": "Volume semanal extremamente baixo: 1.1km natação, 8.7km bike, 0km corrida — dados de zona e carga mensal ausentes impossibilitam análise de distribuição Z1/Z2/Z3. Risco de lesão classificado como MODERADO pelo sistema, o que é paradoxal com volume tão reduzido — pode indicar desconexão de dados. Fase BASE exige construção aeróbica progressiva; volume atual está muito abaixo do mínimo estimulante.",
-    "sec_hoje": "Treino planejado: Intervalado 4x3min, 46min total — sessão de estímulo anaeróbico/limiar. Ainda não executado. Com Body Battery em 24/100 e ausência de dados de sono e HRV, executar intervalados de alta intensidade representa risco elevado de qualidade comprometida e sobrecarga do sistema nervoso autônomo.",
-    "sec_ajuste": "Reduzir intensidade: converter os 4x3min para esforço em Z2 (FC teto 148 bpm), mantendo os 46min totais. Eliminar componente anaeróbico dado o estado de recuperação crítico.",
-    "sec_alertas": "Body Battery em 24/100 é alerta vermelho para sessão intervalada — risco real de acúmulo de fadiga residual. Ausência de HRV e dados de sono impede tomada de decisão segura; monitorar FC durante aquecimento: se RHR dinâmico >75 bpm, interromper e converter para caminhada ativa.",
-    "sec_nutricao": "Pré-treino: 350kcal com CHO de absorção rápida 60-90min antes. Pós-treino: 30g proteína + CHO de reposição imediata; hidratação mínima de 500ml durante sessão dado clima frio (4-7.5°C, chuva 100%) que mascara percepção de desidratação.",
-    "sec_amanha": null,
-    "amanha_ajustado": [],
+    "frase": "Base sólida se constrói um passo de cada vez.",
+    "sec_readiness": "Dados de HRV, sono e Body Battery indisponíveis para análise quantitativa hoje. RHR de 69 bpm sem baseline de referência impede avaliação de tendência. Sono registrado em 0h é provavelmente falha de captura — monitorar ativamente na próxima noite.",
+    "sec_treino_ontem": "Run de 5km em 54min com FC média 108bpm (max 130bpm) indica sessão executada em zona aeróbica leve — adequada. Pace de 10:47/km e TE aeróbico de 1.4 confirmam intensidade muito controlada, abaixo do estímulo Z2 esperado. Cadência de 145spm está abaixo do ideal — alvo mínimo 170spm para eficiência mecânica.",
+    "sec_carga": "Volume semanal extremamente baixo: Natação 1.1km, Bike 8.7km, Corrida 5.0km — muito abaixo do mínimo para fase BASE de Half Ironman. Sem dados de ATL/CTL e distribuição de zonas, impossível avaliar polarização, mas risco de lesão MODERADO sinaliza atenção. Prioridade imediata é aumentar volume gradualmente, especialmente bike e natação.",
+    "sec_hoje": "Sem treino agendado ou executado hoje, 2027-01-01. Dia de descanso ativo justificado, especialmente com clima adverso: 4.8°C máx, chuva 100% e vento de 26.6km/h. Aproveitar para recuperação passiva, mobilidade e foco em sono de qualidade.",
+    "sec_ajuste": "Sem treino hoje — manter descanso completo. Priorizar deitar às 22:30 para garantir 8h de sono e chegar amanhã com máxima capacidade para o longão.",
+    "sec_alertas": "Cadência de corrida em 145spm é ponto crítico de eficiência — risco de sobrecarga articular com aumento de volume. Monitorar sincronização HRV/sono a partir de amanhã para validar estado real de recuperação.",
+    "sec_nutricao": "Dia sem treino: manter ingestão de carboidratos moderada (~3-4g/kg) e proteína de 1.6-2.0g/kg para recuperação muscular. Hidratação mínima 2.0L ao longo do dia independente de treino.",
+    "sec_amanha": "Longão aeróbico de 75min está adequado para Semana 1 BASE, porém sem dados de HRV/sono confirmados, manter duração original com FC teto rígido em 145bpm (Z2 real). Se sensação subjetiva for abaixo de 6/10 ao acordar, reduzir para 55min.",
+    "amanha_ajustado": [
+      {
+        "esporte": "run",
+        "tipo": "Longão aeróbico",
+        "duracao_min": 75,
+        "zona": "Z2",
+        "motivo_ajuste": "Mantido conforme plano BASE; FC teto 145bpm e cadência alvo 170spm para corrigir déficit mecânico identificado ontem."
+      }
+    ],
     "status_readiness": "BAIXO",
     "status_carga": "SUAVE",
-    "acao_hoje": "REDUZIR 40%",
-    "analise_hoje": "Intervalado 4x3min com Body Battery em 24/100 e dados de recuperação ausentes é tecnicamente contraindicado. Manter volume mas reduzir para Z2 aeróbico é a decisão mais segura para preservar qualidade de adaptação na semana BASE.",
-    "alerta": "Body Battery 24/100 combinado com ausência de HRV e sono registrado — avaliar cancelamento do componente intervalado antes de iniciar aquecimento."
+    "acao_hoje": "DESCANSO",
+    "analise_hoje": "Nenhum treino executado hoje — dia de descanso em data festiva com clima impeditivo. Decisão correta dentro da Semana 1 BASE.",
+    "alerta": "Dados biométricos críticos (HRV, sono, Body Battery) indisponíveis — sincronizar dispositivo Garmin 965 imediatamente para não comprometer análise de carga das próximas sessões."
   }
 }
