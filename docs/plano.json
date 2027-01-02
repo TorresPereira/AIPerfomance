@@ -195,10 +195,10 @@
           "sessoes": [
             {
               "esporte": "bike",
-              "tipo": "Long ride base",
+              "tipo": "Long ride base (indoor rolo se clima adverso)",
               "duracao_min": 90,
               "zona": "Z2",
-              "descricao": "Pedal longo em ritmo aeróbico estável, manter cadência e posição aerodinâmica.",
+              "descricao": "Manter duração original pois Body Battery e carga semanal baixa permitem absorção; ajuste condicional para 65min apenas se sono noturno for inferior a 6h.",
               "longo": true,
               "estrutura": null,
               "fixo": false

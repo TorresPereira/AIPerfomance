@@ -1,20 +1,20 @@
 {
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T07:01:16.453545Z",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T07:05:17.912658Z",
   "saude": {
     "hrv": null,
     "hrv_7d": null,
     "hrv_status": null,
-    "rhr": 69,
+    "rhr": 61,
     "rhr_baseline": null,
     "sono_h": 0.0,
     "sono_score": null,
     "sono_deep": 0.0,
     "sono_rem": 0.0,
     "sono_awake": 0.0,
-    "body_battery": 0,
-    "stress_avg": 46,
-    "stress_rest": 1.29,
+    "body_battery": 50,
+    "stress_avg": 23,
+    "stress_rest": 60.35,
     "atl": null,
     "ctl": null,
     "tsb": null,
@@ -32,10 +32,10 @@
     "vo2max": null,
     "peso": null,
     "previsoes": {
-      "5K": 1435,
-      "10K": 3129,
-      "Meia": 7153,
-      "Maratona": 15908
+      "5K": 1433,
+      "10K": 3127,
+      "Meia": 7148,
+      "Maratona": 15896
     },
     "risco_lesao": "MODERADO",
     "risco_cor": "#FFB800",
@@ -55,31 +55,8 @@
     "sono_deita": "22:30",
     "sono_deficit_h": null
   },
-  "ontem": [
-    {
-      "mod": "run",
-      "icone": "🏃",
-      "nome": "Erkrath Running",
-      "dist": "5.0km",
-      "dur": "54m02s",
-      "fc": 108.0,
-      "fc_max": 130.0,
-      "cal": 363.0,
-      "cad": 145.71875,
-      "tss": null,
-      "np": 200.0,
-      "swolf": null,
-      "aerobic_te": 1.399999976158142,
-      "anaerobic_te": 0.0,
-      "elev": 32.0,
-      "perf": "10:47/km",
-      "pl": "Pace",
-      "_dist_m": 5005.1298828125,
-      "_dur_s": 3242.549072265625
-    }
-  ],
-  "hoje": [],
-  "amanha": [
+  "ontem": [],
+  "hoje": [
     {
       "icone": "🏃",
       "nome": "Longão aeróbico",
@@ -88,6 +65,18 @@
       "dist": "—",
       "passos": [
         "Mantido conforme plano BASE; FC teto 145bpm e cadência alvo 170spm para corrigir déficit mecânico identificado ontem."
+      ]
+    }
+  ],
+  "amanha": [
+    {
+      "icone": "🚴",
+      "nome": "Long ride base (indoor rolo se clima adverso)",
+      "tipo": "bike",
+      "dur": "90min",
+      "dist": "—",
+      "passos": [
+        "Manter duração original pois Body Battery e carga semanal baixa permitem absorção; ajuste condicional para 65min apenas se sono noturno for inferior a 6h."
       ]
     }
   ],
@@ -111,18 +100,14 @@
     "run_min": 84.4
   },
   "clima": {
-    "temp_max": 4.8,
-    "temp_min": 1.1,
+    "temp_max": 4.3,
+    "temp_min": 1.7,
     "chuva_pct": 100,
-    "vento_kmh": 26.6,
-    "temp_atual": 3.6,
+    "vento_kmh": 21.6,
+    "temp_atual": 2.3,
     "emoji": "🌧️"
   },
   "hrv_7dias": [
-    {
-      "date": "2026-12-26",
-      "value": 45.0
-    },
     {
       "date": "2026-12-27",
       "value": 52.0
@@ -145,14 +130,14 @@
     },
     {
       "date": "2027-01-01",
+      "value": 55.0
+    },
+    {
+      "date": "2027-01-02",
       "value": null
     }
   ],
   "vo2max_hist": [
-    {
-      "date": "2026-12-17",
-      "value": 47.3
-    },
     {
       "date": "2026-12-18",
       "value": 47.3
@@ -207,6 +192,10 @@
     },
     {
       "date": "2026-12-31",
+      "value": 47.0
+    },
+    {
+      "date": "2027-01-01",
       "value": 47.0
     }
   ],
@@ -376,28 +365,28 @@
     "fase": "BASE"
   },
   "insights": {
-    "frase": "Base sólida se constrói um passo de cada vez.",
-    "sec_readiness": "Dados de HRV, sono e Body Battery indisponíveis para análise quantitativa hoje. RHR de 69 bpm sem baseline de referência impede avaliação de tendência. Sono registrado em 0h é provavelmente falha de captura — monitorar ativamente na próxima noite.",
-    "sec_treino_ontem": "Run de 5km em 54min com FC média 108bpm (max 130bpm) indica sessão executada em zona aeróbica leve — adequada. Pace de 10:47/km e TE aeróbico de 1.4 confirmam intensidade muito controlada, abaixo do estímulo Z2 esperado. Cadência de 145spm está abaixo do ideal — alvo mínimo 170spm para eficiência mecânica.",
-    "sec_carga": "Volume semanal extremamente baixo: Natação 1.1km, Bike 8.7km, Corrida 5.0km — muito abaixo do mínimo para fase BASE de Half Ironman. Sem dados de ATL/CTL e distribuição de zonas, impossível avaliar polarização, mas risco de lesão MODERADO sinaliza atenção. Prioridade imediata é aumentar volume gradualmente, especialmente bike e natação.",
-    "sec_hoje": "Sem treino agendado ou executado hoje, 2027-01-01. Dia de descanso ativo justificado, especialmente com clima adverso: 4.8°C máx, chuva 100% e vento de 26.6km/h. Aproveitar para recuperação passiva, mobilidade e foco em sono de qualidade.",
-    "sec_ajuste": "Sem treino hoje — manter descanso completo. Priorizar deitar às 22:30 para garantir 8h de sono e chegar amanhã com máxima capacidade para o longão.",
-    "sec_alertas": "Cadência de corrida em 145spm é ponto crítico de eficiência — risco de sobrecarga articular com aumento de volume. Monitorar sincronização HRV/sono a partir de amanhã para validar estado real de recuperação.",
-    "sec_nutricao": "Dia sem treino: manter ingestão de carboidratos moderada (~3-4g/kg) e proteína de 1.6-2.0g/kg para recuperação muscular. Hidratação mínima 2.0L ao longo do dia independente de treino.",
-    "sec_amanha": "Longão aeróbico de 75min está adequado para Semana 1 BASE, porém sem dados de HRV/sono confirmados, manter duração original com FC teto rígido em 145bpm (Z2 real). Se sensação subjetiva for abaixo de 6/10 ao acordar, reduzir para 55min.",
+    "frase": "Base sólida se constrói pedalando com disciplina de zona.",
+    "sec_readiness": "HRV e RHR sem baseline definido — impossível avaliar tendência com precisão. Body Battery em 50/100 com stress médio de 23 indica recuperação parcial, não ideal. Sono registrado em 0h é um dado crítico ausente ou falho; assumindo privação real, o estado de prontidão é comprometido.",
+    "sec_treino_ontem": null,
+    "sec_carga": "Volume semanal extremamente baixo: 1.1km natação, 8.7km bike, 5.0km corrida — bem abaixo do mínimo esperado para Semana 1 de Base Half Ironman. Sem dados de ATL/CTL ou zonas mensais, risco de lesão classificado como MODERADO pode refletir retomada após período sem treino. Distribuição Z1/Z2/Z3 indisponível; prioridade deve ser volume Z2 controlado.",
+    "sec_hoje": "Longão aeróbico de 75min planejado, mas ainda não executado. Clima adverso (4.3°C, chuva 100%, vento 21.6km/h) torna a corrida externa de longa duração arriscada — risco de hipotermia e queda de rendimento. Executar em esteira se possível, mantendo FC estritamente em Z2 (estimado 130–148bpm para perfil padrão).",
+    "sec_ajuste": "Manter 75min mas executar em ambiente controlado (esteira); FC teto 148bpm, ritmo Z2 estável sem picos. Reduzir para 55min se sensação subjetiva de fadiga for alta ao iniciar.",
+    "sec_alertas": "Dado de sono zerado compromete análise de recuperação real — verificar sincronização do dispositivo. Body Battery 50 sem HRV confiável impede avaliação de prontidão objetiva. Clima extremo hoje (4.3°C, 100% chuva) contraindica treino outdoor.",
+    "sec_nutricao": "Pré-treino: 350kcal com CHO de absorção rápida 60–90min antes. Pós-treino: 30g proteína + CHO para reposição glicogênica; hidratação mínima 600ml durante os 75min mesmo em clima frio.",
+    "sec_amanha": "Long ride base 90min Z2 mantido, mas condicional: verificar clima (previsão fria persiste) e priorizar treino indoor no rolo. Se sono tonight atingir 7h+, manter 90min; caso contrário, reduzir para 65min mantendo Z2 intacto.",
     "amanha_ajustado": [
       {
-        "esporte": "run",
-        "tipo": "Longão aeróbico",
-        "duracao_min": 75,
+        "esporte": "bike",
+        "tipo": "Long ride base (indoor rolo se clima adverso)",
+        "duracao_min": 90,
         "zona": "Z2",
-        "motivo_ajuste": "Mantido conforme plano BASE; FC teto 145bpm e cadência alvo 170spm para corrigir déficit mecânico identificado ontem."
+        "motivo_ajuste": "Manter duração original pois Body Battery e carga semanal baixa permitem absorção; ajuste condicional para 65min apenas se sono noturno for inferior a 6h."
       }
     ],
-    "status_readiness": "BAIXO",
+    "status_readiness": "MODERADO",
     "status_carga": "SUAVE",
-    "acao_hoje": "DESCANSO",
-    "analise_hoje": "Nenhum treino executado hoje — dia de descanso em data festiva com clima impeditivo. Decisão correta dentro da Semana 1 BASE.",
-    "alerta": "Dados biométricos críticos (HRV, sono, Body Battery) indisponíveis — sincronizar dispositivo Garmin 965 imediatamente para não comprometer análise de carga das próximas sessões."
+    "acao_hoje": "MANTER",
+    "analise_hoje": "Longão de 75min em Z2 é adequado para o estado atual e fase de base; executar indoor dado o clima extremo, controlando FC abaixo de 148bpm para garantir estímulo aeróbico sem sobrecarga.",
+    "alerta": "Dado de sono 0h pode indicar falha de sincronização — confirmar manualmente; se privação real, reavaliar intensidade do treino antes de iniciar."
   }
 }
